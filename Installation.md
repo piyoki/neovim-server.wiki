@@ -43,6 +43,8 @@ yay -S nerd-fonts-droid-sans-mono
 
 ## Install Neovim Server
 
+Since Neovim Server is compiled in a containerized environment, simply pull the `latest` container image from Docker Hub to finish the installation
+
 ```bash
 docker pull hikariai/nvim-server:latest
 ```
