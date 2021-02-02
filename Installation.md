@@ -5,7 +5,7 @@ Neovim-Server is mostly written in TypeScript and is compiled in a containerized
 * `Docker` >= 19.03
 * `Nerd Font` is required to install, or you may encounter font distrotion issue
 
-### Install Docker Daemon on Linux (amd64/arm64)
+## Install Docker Daemon on Linux (amd64/arm64)
 
 ```bash
 sudo wget -qO- https://get.docker.com/ | sh
@@ -15,24 +15,24 @@ sudo systemctl enable docker
 
 You may find installation guides on other platforms [HERE](https://docs.docker.com/get-docker/)
 
-### Install Nerd Font
+## Install Nerd Font
 
 `Driod Sans Mono Nerd Font` is required to be downloaded since it is the default font of the container. You may find the installation guide below. To use other fonts, please find the instructions on the Nerd Font repository
 
-#### Linux
+### Linux
 
 ```bash
 mkdir -p ~/.local/share/fonts
 cd ~/.local/share/fonts && curl -fLo "Droid Sans Mono for Powerline Nerd Font Complete.otf" https://github.com/ryanoasis/nerd-fonts/raw/master/patched-fonts/DroidSansMono/complete/Droid%20Sans%20Mono%20Nerd%20Font%20Complete.otf
 ```
 
-#### macOS
+### macOS
 
 ```bash
 cd ~/Library/Fonts && curl -fLo "Droid Sans Mono for Powerline Nerd Font Complete.otf" https://github.com/ryanoasis/nerd-fonts/raw/master/patched-fonts/DroidSansMono/complete/Droid%20Sans%20Mono%20Nerd%20Font%20Complete.otf
 ```
 
-#### Arch User ONLY
+### Arch User ONLY
 
 ```bash
 yay -S nerd-fonts-droid-sans-mono
