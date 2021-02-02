@@ -19,32 +19,84 @@ Notes:
 
 Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
-#### Sava Quit and Reload
+#### Save, Quit, and Reload
 
-|  Mode  | Operators |     Equivalent     |            Usage            |
-| :----: | :-------: | :----------------: | :-------------------------: |
-| Normal |    `S`    |        `:w`        | Write (Save) current buffer |
-| Normal |    `Q`    |        `:q`        |   Quit the current buffer   |
-| Normal |    `R`    | `:source $MYVIMRC` |    Reload neovim config     |
+|  Mode  | Operator |     Equivalent     |            Usage            |
+| :----: | :------: | :----------------: | :-------------------------: |
+| Normal |   `S`    |        `:w`        | Write (Save) current buffer |
+| Normal |   `Q`    |        `:q`        |   Quit the current buffer   |
+| Normal |   `R`    | `:source $MYVIMRC` |    Reload neovim config     |
+| Insert |   `jj`   |      `<Esc>`       |      Quit insert mode       |
 
 #### File Navigation
 
-|  Mode  | Operators | Equivalent |                      Usage                       |
-| :----: | :-------: | :--------: | :----------------------------------------------: |
-| Normal |    `J`    |    `5j`    |             Move cursor 5 lines down             |
-| Normal |    `K`    |    `5k`    |              Move cursor 5 lines up              |
-| Normal |    `L`    |    `w`     |           Move cursor to the next word           |
-| Normal |    `H`    |    `b`     |         Move cursor to the previous word         |
-| Normal |  `<C-l>`  |    `$`     |    Move cursor to the end of the current line    |
-| Normal |  `<C-h>`  |    `^`     | Move cursor to the bingeing of the current line  |
-| Normal |    `=`    |    `n`     |                   Next result                    |
-| Normal |    `-`    |    `N`     |                 Previous result                  |
-| Normal |    `G`    |    `G`     |      Move cursor the last line of the file       |
-| Normal |   `gg`    |    `gg`    |    Move cursor to the first line of the file     |
-| Visual |  `<C-e>`  |    `$`     |      Move cursor to the end of current line      |
-| Visual |  `<C-a>`  |    `^`     | Move cursor to the beginning of the current line |
-| Insert |  `<C-e>`  |    `$`     |      Move cursor to the end of current line      |
-| Insert |  `<C-a>`  |    `^`     | Move cursor to the beginning of the current line |
+|  Mode  | Operator | Equivalent |                      Usage                       |
+| :----: | :------: | :--------: | :----------------------------------------------: |
+| Normal |   `J`    |    `5j`    |             Move cursor 5 lines down             |
+| Normal |   `K`    |    `5k`    |              Move cursor 5 lines up              |
+| Normal |   `L`    |    `w`     |           Move cursor to the next word           |
+| Normal |   `H`    |    `b`     |         Move cursor to the previous word         |
+| Normal |   `=`    |    `n`     |                   Next result                    |
+| Normal |   `-`    |    `N`     |                 Previous result                  |
+| Normal |   `G`    |    `G`     |      Move cursor the last line of the file       |
+| Normal |   `gg`   |    `gg`    |    Move cursor to the first line of the file     |
+| Normal | `<C-e>`  |    `$`     |    Move cursor to the end of the current line    |
+| Normal | `<C-a>`  |    `^`     | Move cursor to the beginning of the current line |
+| Visual | `<C-e>`  |    `$`     |    Move cursor to the end of the current line    |
+| Visual | `<C-a>`  |    `^`     | Move cursor to the beginning of the current line |
+| Insert | `<C-e>`  |    `$`     |    Move cursor to the end of the current line    |
+| Insert | `<C-a>`  |    `^`     | Move cursor to the beginning of the current line |
+
+#### Indentation
+
+|  Mode  | Operator  | Equivalent |      Usage       |
+| :----: | :-------: | :--------: | :--------------: |
+| Normal |   `>>`    |    `>>`    |   Indent once    |
+| Normal |   `<<`    |    `<<`    | Undo indent once |
+| Insert |  `<TAB>`  |  `<C-t>`   |   Indent once    |
+| Insert | `<S-TAB>` |  `<C-d>`   | Undo indent once |
+| Visual |  `<TAB>`  |   `>gv`    |   Indent once    |
+| Visual | `<S-TAB>` |   `<gv`    | Undo Indent once |
+
+#### Utilities
+
+|  Mode  |    Operator    |    Equivalent     |          Usage          |
+| :----: | :------------: | :---------------: | :---------------------: |
+| Normal |      `sc`      | `:set spell!<CR>` |       Spell Check       |
+| Normal |      `fg`      |   `:r !figlet`    |         Figlet          |
+| Normal |      `za`      |       `za`        |    Fold a paragraph     |
+| Normal | `<LEADER><CR>` |   `:nohlsearch`   | Toggle highlight search |
+
+#### Windows, Split, Buffer and Tab
+
+|  Mode  |     Operator      |            Equivalent             |                         Usage                         |
+| :----: | :---------------: | :-------------------------------: | :---------------------------------------------------: |
+| Normal |       `sr`        | `:set splitright<CR>:vsplit<CR>`  |  Split window vertically and focus the right window   |
+| Normal |       `sl`        |  `:nosplitright<CR>:vsplit<CR>`   |   Split window vertically and focus the left window   |
+| Normal |       `su`        | `:set nosplitbelow<CR>:split<CR>` |  Split window horizontally and focus the top window   |
+| Normal |       `sd`        |  `:set splitbelow<CR>:split<CR>`  | Split window horizontally and focus the bottom window |
+| Normal |       `sh`        |          `<C-w>t<C-w>H`           |          Change split direction horizontally          |
+| Normal |       `sv`        |          `<C-w>t<c-w>K`           |           Change split direction vertically           |
+| Normal |    `<LEADER>h`    |             `<C-w>h`              |             Move focus to the left window             |
+| Normal |    `<LEADER>j`    |             `<C-w>j`              |            Move focus to the bottom window            |
+| Normal |    `<LEADER>k`    |             `<C-w>k`              |             Move focus to the top window              |
+| Normal |    `<LEADER>l`    |             `<C-w>l`              |            Move focus to the right window             |
+| Normal |  `<LEADER><up>`   |           `:res+5<CR>`            |        Increase the height of the window by 5         |
+| Normal | `<LEADER><down>`  |           `:res-5<CR>`            |        Decrease the height of the window by 5         |
+| Normal | `<LEADER><right>` |       `:vertical resize+5`        |         Increase the width of the window by 5         |
+| Normal | `<Leader><left>`  |       `:vertical resize-5`        |        Decrease the height of the window by 5         |
+| Normal |      `<TAB>`      |             `:bnext`              |                Move the to next buffer                |
+| Normal |     `<S-TAB>`     |           `:bprevious`            |              Move to the previous buffer              |
+| Normal |      `<C-i>`      |              `<C-i>`              |        Go to he next position in the jump list        |
+| Normal |      `<C-o>`      |              `<C-o>`              |     Go to the previous position in the jump list      |
+
+#### Searching (LeaderF Plugin)
+
+|  Mode  | Operator |                  Equivalent                   |          Usage          |
+| :----: | :------: | :-------------------------------------------: | :---------------------: |
+| Normal |   `ff`   |              `:Leaderf file<CR>`              |      Search files       |
+| Normal |   `fs`   |  `:<C-u><C-r>=printf("Leaderf line %s", "")`  | Search content in lines |
+| Normal |   `fb`   | `:<C-u><C-r>=printf("Leaderf buffer %s", "")` |     Search buffers      |
 
 ## Plugins Key Mappings
 
@@ -54,7 +106,7 @@ Surround.vim is all about "surroundings": parentheses, brackets, quotes, XML tag
 
 Docs: [https://github.com/tpope/vim-surround](https://github.com/tpope/vim-surround)
 
-|  Mode  |     Operators      |              Example              |            Usage             |
+|  Mode  |      Operator      |              Example              |            Usage             |
 | :----: | :----------------: | :-------------------------------: | :--------------------------: |
 | Normal | `yss<quote type>`  |               yss"                | Wrap the entire line with "" |
 | Normal | `ysiw<quote type>` |               ysiw"               |      Wrap word with ""       |
@@ -68,7 +120,7 @@ Rnvimr is a NeoVim plugin that allows you to use Ranger in a floating window.
 
 Docs: [https://github.com/kevinhwang91/rnvimr](https://github.com/kevinhwang91/rnvimr)
 
-|  Mode  |      Operators      |              Usage              |
+|  Mode  |      Operator       |              Usage              |
 | :----: | :-----------------: | :-----------------------------: |
 | Normal |     `<LEADER>r`     | Toggle Ranger in a float window |
 | Normal |       `<C-t>`       |     Open file in a new tab      |
@@ -84,7 +136,7 @@ A powerful tool to comment lines
 
 Docs: https://github.com/preservim/nerdcommenter
 
-|  Mode  |     Operators      |                        Usage                         |
+|  Mode  |      Operator      |                        Usage                         |
 | :----: | :----------------: | :--------------------------------------------------: |
 | Visual |    `<LEADER>/`     | Toggle comment on the current line or selected block |
 | Visual |    `<LEADER>cc`    |    Comment out the current line or selected block    |
@@ -97,7 +149,7 @@ vim-which-key is vim port of emacs-which-key that displays available keybindings
 
 Docs: https://github.com/liuchengxu/vim-which-key
 
-|  Mode  | Operators  |        Usage        |
+|  Mode  |  Operator  |        Usage        |
 | :----: | :--------: | :-----------------: |
 | Visual | `<LEADER>` | Invoke the menu bar |
 | Normal | `<LEADER>` | Invoke the menu bar |
@@ -108,7 +160,7 @@ Use (Neo)Vim terminal in the floating/popup window.
 
 Docs: [https://github.com/voldikss/vim-floaterm](https://github.com/voldikss/vim-floaterm)
 
-|   Mode   |        Operators         |                    Usage                    |
+|   Mode   |         Operator         |                    Usage                    |
 | :------: | :----------------------: | :-----------------------------------------: |
 |  Normal  |       `<LEADER>T`        |      Invoke the float terminal window       |
 | Terminal |           `X`            |       Hide the float terminal window        |
@@ -123,4 +175,12 @@ Docs: [https://github.com/wfxr/minimap.vim](https://github.com/wfxr/minimap.vim)
 |  Mode  |  Operator   |                 Usage                 |
 | :----: | :---------: | :-----------------------------------: |
 | Normal | `<LEADER>m` | Toggle the mini-map on the right side |
+
+### LeaderF
+
+|  Mode  | Operator |          Usage          |
+| :----: | :------: | :---------------------: |
+| Normal |   `ff`   |      Search files       |
+| Normal |   `fs`   | Search content in lines |
+| Normal |   `fb`   |     Search buffers      |
 
