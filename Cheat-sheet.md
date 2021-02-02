@@ -30,7 +30,7 @@ Docs: [https://github.com/kevinhwang91/rnvimr](https://github.com/kevinhwang91/r
 
 |  Mode  |     Operators     |              Usage              |
 | :----: | :---------------: | :-----------------------------: |
-| Normal |     <LEADER>r     | Toggle Ranger in a float window |
+| Normal |    <<LEADER>>r    | Toggle Ranger in a float window |
 | Normal |       <C-t>       |     Open file in a new tab      |
 | Normal |       <C-v>       |  Open file in a vertical split  |
 | Normal |       <C-x>       | Open file in a horizontal split |
