@@ -51,5 +51,5 @@ docker pull hikariai/nvim-server:latest
 
 Check out all available tags on [Docker Hub](https://hub.docker.com/r/hikariai/nvim-server/tags?page=1&ordering=last_updated)
 
-## Build container image manually
+## Build Container Image Manually
 
