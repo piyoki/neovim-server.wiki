@@ -1,4 +1,5 @@
 * [Basic Key Mappings](#basic-key-mappings)
+* [Leader Key Mappings](#leader-key-mappings)
 * [Plugins Key Mappings](#plugins-key-mappings)
   * [vim-surround](#vim-surround)
   * [Rnvimr](#rnvimr-ranger)
@@ -7,6 +8,8 @@
   * [Float Term](#float-term)
   * [Minimap](minimap)
   * [LeaderF](#leaderf)
+  * [Undo Tree](#undo-tree)
+  * [Tabular](#tabular)
 
 ## Basic Key Mappings
 
@@ -27,7 +30,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal |   `S`    |        `:w`        | Write (Save) current buffer |
 | Normal |   `Q`    |        `:q`        |   Quit the current buffer   |
 | Normal |   `R`    | `:source $MYVIMRC` |    Reload neovim config     |
-| Insert |   `jj`   |      `<Esc>`       |      Quit insert mode       |
+| Insert |   `jj`   |     `<Esc>:w`      |      Quit insert mode       |
 
 #### File Navigation
 
@@ -48,6 +51,13 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Insert | `<C-e>`  |    `$`     |    Move cursor to the end of the current line    |
 | Insert | `<C-a>`  |    `^`     | Move cursor to the beginning of the current line |
 
+#### Comment (NERD Commenter Plugin)
+
+|  Mode  |  Operator   |           Equivalent            |                        Usage                         |
+| :----: | :---------: | :-----------------------------: | :--------------------------------------------------: |
+| Normal | `<LEADER>/` | `:call NERDComment(0,"toggle")` | Toggle comment on the current line or selected block |
+| Visual | `<LEADER>/` | `:call NERDComment(0,"toggle")` | Toggle comment on the current line or selected block |
+
 #### Indentation
 
 |  Mode  | Operator  | Equivalent |      Usage       |
@@ -61,12 +71,19 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 #### Utilities
 
-|  Mode  |    Operator    |    Equivalent     |          Usage          |
-| :----: | :------------: | :---------------: | :---------------------: |
-| Normal |      `sc`      | `:set spell!<CR>` |       Spell Check       |
-| Normal |      `fg`      |   `:r !figlet`    |         Figlet          |
-| Normal |      `za`      |       `za`        | Fold/Unfold a paragraph |
-| Normal | `<LEADER><CR>` |   `:nohlsearch`   | Toggle highlight search |
+|  Mode  |    Operator    |        Equivalent        |                    Usage                     |
+| :----: | :------------: | :----------------------: | :------------------------------------------: |
+| Normal |      `sc`      |    `:set spell!<CR>`     |                 Spell Check                  |
+| Normal |      `fg`      |       `:r !figlet`       |                    Figlet                    |
+| Normal |      `za`      |           `za`           |           Fold/Unfold a paragraph            |
+| Normal | `<LEADER><CR>` |      `:nohlsearch`       |           Toggle highlight search            |
+| Visual |      `tb`      | `:Tabularize /<pattern>` |  Format a block of text in certain pattern   |
+| Normal |  `<LEADER>m`   |            ``            |    Toggle the mini-map on the right side     |
+| Normal |  `<LEADER>r`   |   `:RnvimrToggle<CR>`    | Toggle Ranger file manager in a popup window |
+| Normal |  `<LEADER>T`   |    `:FloatermToggle`     |     Toggle a terminal in a popup window      |
+| Normal |  `<LEADER>S`   |       `:Startify`        |     Jump to the navigation starting page     |
+| Normal |  `<LEADER>e`   |  `:CocCommand explorer`  |           Toggle coc file manager            |
+| Normal |    `<C-n>`     |    `:NERDTreeToggle`     |         Toggle NerdTree file manager         |
 
 #### Windows, Split, Buffer and Tab
 
@@ -90,6 +107,10 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal |     `<S-TAB>`     |           `:bprevious`            |              Move to the previous buffer              |
 | Normal |      `<C-i>`      |              `<C-i>`              |        Go to he next position in the jump list        |
 | Normal |      `<C-o>`      |              `<C-o>`              |     Go to the previous position in the jump list      |
+| Normal |    `<LEADER>=`    |            `:tabnext`             |                    Go the next tab                    |
+| Normal |    `<LEADER>-`    |            `:-tabnext`            |                Go to the previous tab                 |
+| Visual |    `<LEADER>p`    |   `<Plug>(coc-format-selected)`   |           Format the selected block of code           |
+| Normal |    `<LEADER>p`    |   `<Plug>(coc-format-selected)`   |           Format the selected block of code           |
 
 #### Searching (LeaderF Plugin)
 
@@ -98,6 +119,10 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal |   `ff`   |              `:Leaderf file<CR>`              |      Search files       |
 | Normal |   `fs`   |  `:<C-u><C-r>=printf("Leaderf line %s", "")`  | Search content in lines |
 | Normal |   `fb`   | `:<C-u><C-r>=printf("Leaderf buffer %s", "")` |     Search buffers      |
+
+## Leader Key Mappings
+
+
 
 ## Plugins Key Mappings
 
@@ -179,9 +204,31 @@ Docs: [https://github.com/wfxr/minimap.vim](https://github.com/wfxr/minimap.vim)
 
 ### LeaderF
 
+Docs: 
+
 |  Mode  | Operator |          Usage          |
 | :----: | :------: | :---------------------: |
 | Normal |   `ff`   |      Search files       |
 | Normal |   `fs`   | Search content in lines |
 | Normal |   `fb`   |     Search buffers      |
+
+### Undo Tree
+
+The plug-in visualizes undo history and makes it easier to browse and switch between different undo branches
+
+Docs: [https://github.com/mbbill/undotree](https://github.com/mbbill/undotree)
+
+|  Mode  |  Operator   |      Usage       |
+| :----: | :---------: | :--------------: |
+| Normal | `<LEADER>u` | Toggle Undo Tree |
+
+### Tabular
+
+Sometimes, it's useful to line up text. Naturally, it's nicer to have the computer do this for you, since aligning things by hand quickly becomes unpleasant. While there are other plugins for aligning text, the ones I've tried are either impossibly difficult to understand and use, or too simplistic to handle complicated tasks. This plugin aims to make the easy things easy and the hard things possible, without providing an unnecessarily obtuse interface. It's still a work in progress, and criticisms are welcome.
+
+Docs: [https://github.com/godlygeek/tabular](https://github.com/godlygeek/tabular)
+
+|  Mode  | Operator |                   Usage                   |
+| :----: | :------: | :---------------------------------------: |
+| Visual |   `tb`   | Format a block of text in certain pattern |
 
