@@ -55,10 +55,15 @@ Check out all available tags on [Docker Hub](https://hub.docker.com/r/hikariai/n
 
 To customize the container in your preference, you may build the image manually and add/remove the pre-built plugins in [./nvim/vim-plugs/plugins.vim](https://github.com/yqlbu/neovim-server/blob/master/nvim/vim-plugs/plugins.vim)
 
+The pre-built image comes with several common coc-extensions, you may modify the extension list to adjust your need. Simply follow the instructions on the [Customization Page]()
+
+To install additonal coc-extensions
+
 Notes: 
 
 * `docker-compose` is required
-* Clone the repo and type the following command to build the image manually
+* The pre-built image comes with several common coc-extensions, you may modify the extension list to adjust your need. Simply follow the instructions on the [Customization Page]()
+* To install additional coc-extensions without modifying the extension list, follow the guides on [coc-nvim Wiki page](https://github.com/neoclide/coc.nvim/wiki/Using-coc-extensions)
 
 ```bash
 docker-compose build neovim-server
