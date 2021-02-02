@@ -13,7 +13,7 @@ sudo usermod -aG docker $USER
 sudo systemctl enable docker
 ```
 
-You may find installation guides on other platforms [HERE](https://docs.docker.com/get-docker/).
+You may find installation guides on other platforms [HERE](https://docs.docker.com/get-docker/)
 
 ### Install NerdFont
 
