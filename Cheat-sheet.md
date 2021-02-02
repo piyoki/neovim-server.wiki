@@ -3,6 +3,8 @@
 * [Basic Key Mappings](#basic-key-mappings)
 * [Plugins Key Mappings](#plugins-key-mappings)
   * [vim-surround](#vim-surround)
+  * [Rnvimr](#rnvimr)
+  * [NERD Commenter](#nerd-commenter)
 
 ## Basic Key Mappings
 
