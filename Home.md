@@ -1,6 +1,6 @@
 ## [Installation](https://github.com/yqlbu/neovim-server/wiki/Installation)
 
-* ()
+* [Requirements](https://github.com/yqlbu/neovim-server/wiki/Installation#requirements)
 
 ## [Usage](https://github.com/yqlbu/neovim-server/wiki/Usage)
 
