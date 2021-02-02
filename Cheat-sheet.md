@@ -12,4 +12,9 @@
 
 Docs: [https://github.com/tpope/vim-surround](https://github.com/tpope/vim-surround)
 
-`cs"'`
+| Operators  | Example |            Usage             |
+| :--------: | :-----: | :--------------------------: |
+| yss<quote> |  yss"   | wrap the entire line with "" |
+| ds<quote>  |   ds"   |       delete quote ""        |
+| cs<quote>  |  cs"'   |  change quote from "" to ''  |
+
