@@ -10,6 +10,6 @@
 
 ### vim-surround
 
-Docs: ![](https://github.com/tpope/vim-surround)
+Docs: [](https://github.com/tpope/vim-surround)
 
 `cs"'`
