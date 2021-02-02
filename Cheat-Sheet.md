@@ -239,3 +239,4 @@ Docs: [https://github.com/godlygeek/tabular](https://github.com/godlygeek/tabula
 | :----: | :------: | :---------------------------------------: |
 | Visual |   `tb`   | Format a block of text in certain pattern |
 
+/ searching
