@@ -53,7 +53,12 @@ Check out all available tags on [Docker Hub](https://hub.docker.com/r/hikariai/n
 
 ## Build Container Image Manually
 
-Notes: `docker-compose` is required
+To customize the container in your preference, you may build the image manually and add/remove the pre-built plugins in [./nvim/vim-plugs/plugins.vim]()
+
+Notes: 
+
+* `docker-compose` is required
+* Clone the repo and type the following command to build the image manually
 
 ```bash
 docker-compose build neovim-server
