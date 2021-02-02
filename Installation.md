@@ -17,6 +17,8 @@ You may find installation guides on other platforms [HERE](https://docs.docker.c
 
 ### Install NerdFont
 
+`Driod Sans Mono Nerd Font` is required to be downloaded since it is the default font of the container. You may find the installation guide below. To use other fonts, please find the instructions on the Nerd Font repository
+
 #### Linux
 
 ```bash
