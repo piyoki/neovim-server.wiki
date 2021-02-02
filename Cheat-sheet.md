@@ -1,5 +1,3 @@
-# Cheat Sheet
-
 * [Basic Key Mappings](#basic-key-mappings)
 * [Plugins Key Mappings](#plugins-key-mappings)
   * [vim-surround](#vim-surround)
