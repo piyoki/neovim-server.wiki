@@ -14,13 +14,13 @@ Surround.vim is all about "surroundings": parentheses, brackets, quotes, XML tag
 
 Docs: [https://github.com/tpope/vim-surround](https://github.com/tpope/vim-surround)
 
-|  Mode  |  Operators  |              Example              |            Usage             |
-| :----: | :---------: | :-------------------------------: | :--------------------------: |
-| Normal | yss<quote>  |               yss"                | Wrap the entire line with "" |
-| Normal | ysiw<quote> |               ysiw"               |      Wrap word with ""       |
-| Visual |  S<quote>   | Selected the text then press [S"] |  Wrap selected text with ""  |
-| Normal |  ds<quote>  |                ds"                |       Delete quote ""        |
-| Normal |  cs<quote>  |               cs"'                |  Change quote from "" to ''  |
+|  Mode  |   Operators   |              Example              |            Usage             |
+| :----: | :-----------: | :-------------------------------: | :--------------------------: |
+| Normal | `yss<quote>`  |               yss"                | Wrap the entire line with "" |
+| Normal | `ysiw<quote>` |               ysiw"               |      Wrap word with ""       |
+| Visual |  `S<quote>`   | Selected the text then press [S"] |  Wrap selected text with ""  |
+| Normal |  `ds<quote>`  |                ds"                |       Delete quote ""        |
+| Normal | `cs<quote> `  |               cs"'                |  Change quote from "" to ''  |
 
 ### Rnvimr (Ranger)
 
@@ -44,12 +44,12 @@ A powerful tool to comment lines
 
 Docs: https://github.com/preservim/nerdcommenter
 
-|  Mode  |    Operators     |                        Usage                         |
-| :----: | :--------------: | :--------------------------------------------------: |
-| Visual |   `<LEADER>/`    | Toggle comment on the current line or selected block |
-| Visual |    <LEADER>cc    |    Comment out the current line or selected block    |
-| Visual |    <LEADER>cu    |           Uncomments the selected line(s).           |
-| Visual | <LEADER>c<SPACE> | Toggle comment on the current line or selected block |
+|  Mode  |     Operators      |                        Usage                         |
+| :----: | :----------------: | :--------------------------------------------------: |
+| Visual |    `<LEADER>/`     | Toggle comment on the current line or selected block |
+| Visual |    `<LEADER>cc`    |    Comment out the current line or selected block    |
+| Visual |    `<LEADER>cu`    |           Uncomments the selected line(s).           |
+| Visual | `<LEADER>c<SPACE>` | Toggle comment on the current line or selected block |
 
 
 
