@@ -10,7 +10,7 @@
 
 ## [Customization](https://github.com/yqlbu/neovim-server/wiki/Customization)
 
-## [Environment variables](https://github.com/yqlbu/neovim-server/wiki/Installation-variables)
+## [Environment variables](https://github.com/yqlbu/neovim-server/wiki/environment-variables)
 
 ## [Cheat sheet](https://github.com/yqlbu/neovim-server/wiki/Cheat-sheet)
 
