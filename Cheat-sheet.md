@@ -65,7 +65,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | :----: | :------------: | :---------------: | :---------------------: |
 | Normal |      `sc`      | `:set spell!<CR>` |       Spell Check       |
 | Normal |      `fg`      |   `:r !figlet`    |         Figlet          |
-| Normal |      `za`      |       `za`        |    Fold a paragraph     |
+| Normal |      `za`      |       `za`        | Fold/Unfold a paragraph |
 | Normal | `<LEADER><CR>` |   `:nohlsearch`   | Toggle highlight search |
 
 #### Windows, Split, Buffer and Tab
