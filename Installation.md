@@ -61,7 +61,7 @@ Notes:
 
 * `docker-compose` is required
 * The pre-built image comes with several common coc-extensions, you may modify the extension list to adjust your need. Simply follow the instructions on the [Customization Page]()
-* To install additional coc-extensions without modifying the extension list, follow the guides on [coc-nvim Wiki page](https://github.com/neoclide/coc.nvim/wiki/Using-coc-extensions)
+* To install additional coc-extensions without modifying the extension list, follow the guides on [coc-nvim Wiki](https://github.com/neoclide/coc.nvim/wiki/Using-coc-extensions)
 
 ```bash
 docker-compose build neovim-server
