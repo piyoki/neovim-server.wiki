@@ -8,7 +8,7 @@
   * [Searching](#searching-leaderf-plugin)
 * [Leader Key Mappings](#leader-key-mappings)
 * [Plugins Key Mappings](#plugins-key-mappings)
-  * [vim-surround](#vim-surround)
+  * [Vim Surround](#vim-surround)
   * [Rnvimr](#rnvimr-ranger)
   * [NERD Commenter](#nerd-commenter)
   * [Which Key](#which-key)
