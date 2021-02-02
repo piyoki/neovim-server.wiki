@@ -1,4 +1,4 @@
-## [Installation](https://github.com/yqlbu/neovim-server/wiki/Installation)
+## [⚙️ Installation](https://github.com/yqlbu/neovim-server/wiki/Installation)
 
 * [Requirements](https://github.com/yqlbu/neovim-server/wiki/Installation#requirements)
 * [Install Docker Daemon](https://github.com/yqlbu/neovim-server/wiki/Installation#install-docker-daemon-on-linux-amd64arm64)
