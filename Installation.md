@@ -40,3 +40,11 @@ cd ~/Library/Fonts && curl -fLo "Droid Sans Mono for Powerline Nerd Font Complet
 ```bash
 yay -S nerd-fonts-droid-sans-mono
 ```
+
+## Install Neovim Server
+
+```bash
+docker pull hikariai/nvim-server:latest
+```
+
+Check out all available tags on [Docker Hub](https://hub.docker.com/r/hikariai/nvim-server/tags?page=1&ordering=last_updated)
