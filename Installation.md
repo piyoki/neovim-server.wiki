@@ -57,8 +57,6 @@ To customize the container in your preference, you may build the image manually 
 
 The pre-built image comes with several common coc-extensions, you may modify the extension list to adjust your need. Simply follow the instructions on the [Customization Page]()
 
-To install additonal coc-extensions
-
 Notes: 
 
 * `docker-compose` is required
