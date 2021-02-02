@@ -3,6 +3,7 @@
 * [Requirements](https://github.com/yqlbu/neovim-server/wiki/Installation#requirements)
 * [Install Docker Daemon](https://github.com/yqlbu/neovim-server/wiki/Installation#install-docker-daemon-on-linux-amd64arm64)
 * [Install Nerd Font](https://github.com/yqlbu/neovim-server/wiki/Installation#install-nerd-font)
+* [Install Neovim Server](https://github.com/yqlbu/neovim-server/wiki/Installation#install-neovim-server)
 
 ## [Usage](https://github.com/yqlbu/neovim-server/wiki/Usage)
 
