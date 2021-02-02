@@ -11,7 +11,7 @@
 * [Environment Variables](https://github.com/yqlbu/neovim-server/wiki/Usage#environment-variables)
 * [Extensions Usage](https://github.com/yqlbu/neovim-server/wiki/Usage#extensions-usage)
 
-## [Cheat sheet](https://github.com/yqlbu/neovim-server/wiki/Cheat-sheet)
+## [Cheat Sheet](https://github.com/yqlbu/neovim-server/wiki/cheat-sheet)
 
 * [Basic Key Mappings](https://github.com/yqlbu/neovim-server/wiki/Cheat-sheet#basic-key-mappings)
 * [Leader Key Mappings](https://github.com/yqlbu/neovim-server/wiki/Cheat-sheet#leader-key-mappings)
