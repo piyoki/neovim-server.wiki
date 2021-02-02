@@ -2,4 +2,4 @@ blablah
 
 ## Environment Variables
 
-## Extensions
+## Extensions Usage
