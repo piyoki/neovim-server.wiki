@@ -53,7 +53,7 @@ Check out all available tags on [Docker Hub](https://hub.docker.com/r/hikariai/n
 
 ## Build Container Image Manually
 
-To customize the container in your preference, you may build the image manually and add/remove the pre-built plugins in [./nvim/vim-plugs/plugins.vim]()
+To customize the container in your preference, you may build the image manually and add/remove the pre-built plugins in [./nvim/vim-plugs/plugins.vim](https://github.com/yqlbu/neovim-server/blob/master/nvim/vim-plugs/plugins.vim)
 
 Notes: 
 
