@@ -53,3 +53,8 @@ Check out all available tags on [Docker Hub](https://hub.docker.com/r/hikariai/n
 
 ## Build Container Image Manually
 
+Notes: `docker-compose` is required
+
+```bash
+docker-compose build neovim-server
+```
