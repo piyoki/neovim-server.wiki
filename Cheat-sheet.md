@@ -6,6 +6,7 @@
   * [Which Key](#which-key)
   * [Float Term](#float-term)
   * [Minimap](minimap)
+  * [LeaderF](#leaderf)
 
 ## Basic Key Mappings
 
