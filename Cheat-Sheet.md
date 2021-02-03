@@ -7,6 +7,8 @@
   * [Windows, Split, Buffer and Tab](#windows-split-buffer-and-tab)
   * [Searching](#searching-leaderf-plugin)
 * [Leader Key Mappings](#leader-key-mappings)
+  * [Single Mappings](#single-mappings)
+  * [Combination Mappings](#combination-mappings)
 * [Plugins Key Mappings](#plugins-key-mappings)
   * [Vim Surround](#vim-surround)
   * [Rnvimr](#rnvimr-ranger)
@@ -16,7 +18,9 @@
   * [Minimap](minimap)
   * [LeaderF](#leaderf)
   * [Undo Tree](#undo-tree)
+  * [NERDTree](#nerdtree)
   * [Tabular](#tabular)
+  * [Coc](#coc)
 
 ## Basic Key Mappings
 
@@ -91,6 +95,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal |  `<LEADER>S`   |       `:Startify`        |     Jump to the navigation starting page     |
 | Normal |  `<LEADER>e`   |  `:CocCommand explorer`  |           Toggle coc file manager            |
 | Normal |    `<C-n>`     |    `:NERDTreeToggle`     |         Toggle NerdTree file manager         |
+| Normal |  `<LEADER>n`   |    `:NERDTreeToggle`     |         Toggle NerdTree file manager         |
 
 #### Windows, Split, Buffer and Tab
 
@@ -121,15 +126,134 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 #### Searching (LeaderF Plugin)
 
-|  Mode  | Operator |                  Equivalent                   |          Usage          |
-| :----: | :------: | :-------------------------------------------: | :---------------------: |
-| Normal |   `ff`   |              `:Leaderf file<CR>`              |      Search files       |
-| Normal |   `fs`   |  `:<C-u><C-r>=printf("Leaderf line %s", "")`  | Search content in lines |
-| Normal |   `fb`   | `:<C-u><C-r>=printf("Leaderf buffer %s", "")` |     Search buffers      |
+|  Mode  | Operator |                  Equivalent                   |             Usage             |
+| :----: | :------: | :-------------------------------------------: | :---------------------------: |
+| Normal |   `/`    |                      `/`                      | Search word in current buffer |
+| Normal |   `ff`   |              `:Leaderf file<CR>`              |         Search files          |
+| Normal |   `fs`   |  `:<C-u><C-r>=printf("Leaderf line %s", "")`  |    Search content in lines    |
+| Normal |   `fb`   | `:<C-u><C-r>=printf("Leaderf buffer %s", "")` |        Search buffers         |
 
 ## Leader Key Mappings
 
+ Notes:
 
+* Use `Which-Key` bindings by default
+* You may modify the key-bindings to adjust your need. The configuration file can be found in `$HOME/.config/keys/which-key.vim` inside the container
+
+### Single Mappings
+
+|  Mode  |     Operator      |          Equivalent           |          Usage          |
+| :----: | :---------------: | :---------------------------: | :---------------------: |
+| Normal |    `<LEADER>/`    |  `<Plug>NERDCommenterToggle`  |     Toggle Comment      |
+| Normal |    `<LEADER>e`    |    `:CocCommand explorer`     |        Explorer         |
+| Normal |    `<LEADER>f`    |        `:Leaderf File`        |      Search Files       |
+| Normal |    `<LEADER>r`    |        `:RnvimrToggle`        |         Ranger          |
+| Normal |    `<LEADER>n`    |       `:NERDTreeToggle`       |        NERDTree         |
+| Normal |    `<LEADER>S`    |          `:Startify`          |      Start Screen       |
+| Normal |    `<LEADER>p`    | `<Plug>(coc-format-selected)` |     Prettier Format     |
+| Normal |    `<LEADER>h`    |           `<C-w>h`            |    Focus Left Window    |
+| Normal |    `<LEADER>k`    |           `<C-w>k`            |    Focus Top Window     |
+| Normal |    `<LEADER>j`    |           `<C-w>j`            |   Focus Bottom Window   |
+| Normal |    `<LEADER>l`    |           `<C-w>l`            |   Focus Right Window    |
+| Normal |    `<LEADER>-`    |          `:-tabnext`          |      Previous Tab       |
+| Normal |    `<LEADER>=`    |          `:tabnext`           |        Next Tab         |
+| Normal |  `<LEADER><CR>`   |         `:nohlsearch`         | Toggle Highlight Search |
+| Normal |    `<LEADER>b`    |               -               |      LeaderfBuffer      |
+| Normal |    `<LEADER>u`    |       `:UndotreeToggle`       |        UndoTree         |
+| Normal |    `<LEADER>T`    |       `:FloatermToggle`       |        Floaterm         |
+| Normal |    `<LEADER>m`    |               -               |         Minimap         |
+| Normal |    `<LEADER>p`    |               -               |     Prettier Format     |
+| Normal |  `<LEADER><Up>`   |         `:res+5<CR>`          |          Res+5          |
+| Normal | `<LEADER><Down>`  |         `:res-5<CR>`          |          Res-5          |
+| Normal | `<LEADER><Left>`  |       `:vertical res-5`       |    Vertical Resize-5    |
+| Normal | `<LEADER><Right>` |       `:vertical res+5`       |    Vertical Resize+5    |
+
+### Combination Mappings
+
+#### Window
+
+`w` is for Window Operations
+
+|  Mode  | Operator |    Equivalent     |               Usage                |
+| :----: | :------: | :---------------: | :--------------------------------: |
+| Normal |   `v`    |     `<C-w>v`      |      Split Window Vertically       |
+| Normal |   `h`    |     `<C-w>s`      |     Split Window Horizontally      |
+| Normal |   `=`    | `:vertical res+5` | Increase current window width by 5 |
+| Normal |   `-`    | `:vertical res-5` | Decrease current window width by 5 |
+
+#### Telescope
+
+`t` is for Telescope Search
+
+|  Mode  | Operator |        Equivalent        |     Usage      |
+| :----: | :------: | :----------------------: | :------------: |
+| Normal |   `f`    | `:Telescope search_file` |  Search Files  |
+| Normal |   `h`    |  `:Telescope help_tags`  |   Help Tags    |
+| Normal |   `s`    |  `:Telescope live_grep`  |  Search Lines  |
+| Normal |   `b`    |   `:Telescope buffers`   | Search Buffers |
+
+#### Terminal
+
+`x` is for Terminal Operations
+
+|  Mode  | Operator |        Equivalent         |   Usage    |
+| :----: | :------: | :-----------------------: | :--------: |
+| Normal |   `;`    |      `:FloatermNew`       |  Terminal  |
+| Normal |   `d`    | `:FloatermNew lazydocker` | Lazydocker |
+| Normal |   `y`    |    `:FloatermNew ytop`    |    Ytop    |
+| Normal |   `b`    |  `:FloatermNew bashtop`   |  Bashtop   |
+| Normal |   `r`    |   `:FloatermNew ranger`   |   Ranger   |
+| Normal |   `g`    |  `:FloatermNew lazygit`   |  Lazygit   |
+
+#### Coc
+
+`c` is for coc
+
+|  Mode  | Operator |             Equivalent             |                    Usage                     |
+| :----: | :------: | :--------------------------------: | :------------------------------------------: |
+| Normal |   `c`    |        `:CocList commands`         |               CocList commands               |
+| Normal |   `o`    |         `:CocList outline`         |               CocList outline                |
+| Normal |   `m`    |       `:CocList marketplace`       |             CocList marketplace              |
+| Normal |   `d`    |       `:CocList diagnostics`       |             CocList diagnostics              |
+| Normal |   `a`    | `:<Plug>(coc-codeaction-selected)` |   Apply codeAction to the selected region    |
+| Normal |   `rn`   |       `:<Plug>(coc-rename)`        |                    Rename                    |
+| Normal |   `ac`   |     `:<Plug>(coc-codeaction)`      |    Apply codeAction to the current buffer    |
+| Normal |   `qf`   |     `:<Plug>(coc-fix-current)`     | Apply AutoFix to problem on the current line |
+| Normal |   `e`    |       `:CocList extensions`        |              Manage extensions               |
+| Normal |   `k`    |             `:CocPrev`             |    Apply default action to previous item     |
+| Normal |   `j`    |             `:CocNext`             |      Apply default action to next item       |
+| Normal |   `p`    |          `:CocListResume`          |                CocList resume                |
+
+#### Searching
+
+`s` is for General Search (FZF)
+
+|  Mode  | Operator |  Equivalent  |           Usage           |
+| :----: | :------: | :----------: | :-----------------------: |
+| Normal |   `/`    |  `:History`  |      Search history       |
+| Normal |   `;`    | `:Commands`  |      Search commands      |
+| Normal |   `a`    |    `:Ag`     |          Text Ag          |
+| Normal |   `b`    |  `:BLines`   |   Search current buffer   |
+| Normal |   `B`    |  `:Buffers`  |       Open buffers        |
+| Normal |   `c`    |  `:Commits`  |      Search commits       |
+| Normal |   `C`    | `:Bcommits`  |   Search buffer commits   |
+| Normal |   `f`    |   `:Files`   |       Search files        |
+| Normal |   `g`    |  `:GFiles`   |     Search git files      |
+| Normal |   `G`    |  `:GFiles?`  | Search modified git files |
+| Normal |   `h`    |  `:History`  |    Search file history    |
+| Normal |   `H`    | `:History:`  |  Search command history   |
+| Normal |   `l`    |   `:Lines`   |       Search Lines        |
+| Normal |   `m`    |   `:Marks`   |       Search marks        |
+| Normal |   `M`    |   `:Maps`    |    Search normal maps     |
+| Normal |   `p`    | `:Helptags`  |     Search help tags      |
+| Normal |   `P`    |   `:Tags`    |    Search project tags    |
+| Normal |   `s`    | `:Snippets`  |      Search snippers      |
+| Normal |   `S`    |  `:Colors`   |   Search color schemes    |
+| Normal |   `t`    |    `:Rg`     |          Text Rg          |
+| Normal |   `T`    |   `:BTags`   |    Search buffer tags     |
+| Normal |   `w`    |  `:Windows`  |      Search windows       |
+| Normal |   `y`    | `:Filetypes` |     Search file types     |
+| Normal |   `z`    |    `:FZF`    |         Open FZF          |
 
 ## Plugins Key Mappings
 
@@ -211,7 +335,9 @@ Docs: [https://github.com/wfxr/minimap.vim](https://github.com/wfxr/minimap.vim)
 
 ### LeaderF
 
-Docs: 
+An efficient fuzzy finder that helps to locate files, buffers, mrus, gtags, etc. on the fly
+
+Docs: [https://github.com/Yggdroot/LeaderF](https://github.com/Yggdroot/LeaderF)
 
 |  Mode  | Operator |          Usage          |
 | :----: | :------: | :---------------------: |
@@ -229,6 +355,17 @@ Docs: [https://github.com/mbbill/undotree](https://github.com/mbbill/undotree)
 | :----: | :---------: | :--------------: |
 | Normal | `<LEADER>u` | Toggle Undo Tree |
 
+### NERDTree
+
+The NERDTree is a file system explorer for the Vim editor. Using this plugin, users can visually browse complex directory hierarchies, quickly open files for reading or editing, and perform basic file system operations
+
+Docs: [https://github.com/preservim/nerdtree](https://github.com/preservim/nerdtree)
+
+|  Mode  |  Operator   |      Usage      |
+| :----: | :---------: | :-------------: |
+| Normal |   `<C-n>`   | Toggle NERDTree |
+| Normal | `<LEADER>n` | Toggle NERDTree |
+
 ### Tabular
 
 Sometimes, it's useful to line up text. Naturally, it's nicer to have the computer do this for you, since aligning things by hand quickly becomes unpleasant. While there are other plugins for aligning text, the ones I've tried are either impossibly difficult to understand and use, or too simplistic to handle complicated tasks. This plugin aims to make the easy things easy and the hard things possible, without providing an unnecessarily obtuse interface. It's still a work in progress, and criticisms are welcome.
@@ -239,4 +376,10 @@ Docs: [https://github.com/godlygeek/tabular](https://github.com/godlygeek/tabula
 | :----: | :------: | :---------------------------------------: |
 | Visual |   `tb`   | Format a block of text in certain pattern |
 
-/ searching
+#### Coc
+
+Make your Vim/Neovim as smart as VSCode
+
+Docs: [https://github.com/neoclide/coc.nvim](https://github.com/neoclide/coc.nvim)
+
+Check reference [@
