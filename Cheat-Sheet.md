@@ -41,7 +41,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal |   `S`    |        `:w`        | Write (Save) current buffer |
 | Normal |   `Q`    |        `:q`        |   Quit the current buffer   |
 | Normal |   `R`    | `:source $MYVIMRC` |    Reload neovim config     |
-| Insert |   `jj`   |     `<Esc>:w`      |      Quit insert mode       |
+| Insert |   `jj`   |     `<Esc>:w`      |  Quit insert mode and save  |
 
 #### File Navigation
 
@@ -115,7 +115,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal | `<LEADER><down>`  |           `:res-5<CR>`            |        Decrease the height of the window by 5         |
 | Normal | `<LEADER><right>` |       `:vertical resize+5`        |         Increase the width of the window by 5         |
 | Normal | `<Leader><left>`  |       `:vertical resize-5`        |        Decrease the height of the window by 5         |
-| Normal |      `<TAB>`      |             `:bnext`              |                Move the to next buffer                |
+| Normal |      `<TAB>`      |             `:bnext`              |                Move to the next buffer                |
 | Normal |     `<S-TAB>`     |           `:bprevious`            |              Move to the previous buffer              |
 | Normal |      `<C-i>`      |              `<C-i>`              |        Go to he next position in the jump list        |
 | Normal |      `<C-o>`      |              `<C-o>`              |     Go to the previous position in the jump list      |
@@ -302,7 +302,7 @@ Docs: https://github.com/preservim/nerdcommenter
 
 ### Which Key
 
-vim-which-key is vim port of emacs-which-key that displays available keybindings in popup
+vim-which-key is vim port of emacs-which-key that displays available keybindings in a popup
 
 Docs: https://github.com/liuchengxu/vim-which-key
 
@@ -319,8 +319,8 @@ Docs: [https://github.com/voldikss/vim-floaterm](https://github.com/voldikss/vim
 
 |   Mode   |         Operator         |                    Usage                    |
 | :------: | :----------------------: | :-----------------------------------------: |
-|  Normal  |       `<LEADER>T`        |      Invoke the float terminal window       |
-| Terminal |           `X`            |       Hide the float terminal window        |
+|  Normal  |       `<LEADER>T`        |     Invoke the floating terminal window     |
+| Terminal |           `X`            |      Hide the floating terminal window      |
 |  Normal  | `:FloatermNew <Program>` | Open a program in the float terminal window |
 
 ### Minimap
