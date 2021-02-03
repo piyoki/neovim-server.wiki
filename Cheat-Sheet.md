@@ -382,4 +382,5 @@ Make your Vim/Neovim as smart as VSCode
 
 Docs: [https://github.com/neoclide/coc.nvim](https://github.com/neoclide/coc.nvim)
 
-Check reference [@
+Check reference [@](#coc)
+
