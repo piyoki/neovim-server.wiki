@@ -9,6 +9,7 @@
 * [Leader Key Mappings](#leader-key-mappings)
   * [Single Mappings](#single-mappings)
   * [Combination Mappings](#combination-mappings)
+* [Markdown Snippets](#markdown-snippets)
 * [Plugins Key Mappings](#plugins-key-mappings)
   * [Vim Surround](#vim-surround)
   * [Rnvimr](#rnvimr-ranger)
@@ -36,7 +37,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 #### Save, Quit, and Reload
 
-|  Mode  | Operator |     Equivalent     |            Usage            |
+|  Mode  | Shortcut |     Equivalent     |            Usage            |
 | :----: | :------: | :----------------: | :-------------------------: |
 | Normal |   `S`    |        `:w`        | Write (Save) current buffer |
 | Normal |   `Q`    |        `:q`        |   Quit the current buffer   |
@@ -45,7 +46,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 #### File Navigation
 
-|  Mode  | Operator | Equivalent |                      Usage                       |
+|  Mode  | Shortcut | Equivalent |                      Usage                       |
 | :----: | :------: | :--------: | :----------------------------------------------: |
 | Normal |   `J`    |    `5j`    |             Move cursor 5 lines down             |
 | Normal |   `K`    |    `5k`    |              Move cursor 5 lines up              |
@@ -64,14 +65,14 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 #### Comment (NERD Commenter Plugin)
 
-|  Mode  |  Operator   |           Equivalent            |                        Usage                         |
+|  Mode  |  Shortcut   |           Equivalent            |                        Usage                         |
 | :----: | :---------: | :-----------------------------: | :--------------------------------------------------: |
 | Normal | `<LEADER>/` | `:call NERDComment(0,"toggle")` | Toggle comment on the current line or selected block |
 | Visual | `<LEADER>/` | `:call NERDComment(0,"toggle")` | Toggle comment on the current line or selected block |
 
 #### Indentation
 
-|  Mode  | Operator  | Equivalent |      Usage       |
+|  Mode  | Shortcut  | Equivalent |      Usage       |
 | :----: | :-------: | :--------: | :--------------: |
 | Normal |   `>>`    |    `>>`    |   Indent once    |
 | Normal |   `<<`    |    `<<`    | Undo indent once |
@@ -82,7 +83,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 #### Utilities
 
-|  Mode  |    Operator    |        Equivalent        |                    Usage                     |
+|  Mode  |    Shortcut    |        Equivalent        |                    Usage                     |
 | :----: | :------------: | :----------------------: | :------------------------------------------: |
 | Normal |      `sc`      |    `:set spell!<CR>`     |                 Spell Check                  |
 | Normal |      `fg`      |       `:r !figlet`       |                    Figlet                    |
@@ -99,7 +100,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 #### Windows, Split, Buffer and Tab
 
-|  Mode  |     Operator      |            Equivalent             |                         Usage                         |
+|  Mode  |     Shortcut      |            Equivalent             |                         Usage                         |
 | :----: | :---------------: | :-------------------------------: | :---------------------------------------------------: |
 | Normal |       `sr`        | `:set splitright<CR>:vsplit<CR>`  |  Split window vertically and focus the right window   |
 | Normal |       `sl`        |  `:nosplitright<CR>:vsplit<CR>`   |   Split window vertically and focus the left window   |
@@ -126,7 +127,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 #### Searching (LeaderF Plugin)
 
-|  Mode  | Operator |                  Equivalent                   |             Usage             |
+|  Mode  | Shortcut |                  Equivalent                   |             Usage             |
 | :----: | :------: | :-------------------------------------------: | :---------------------------: |
 | Normal |   `/`    |                      `/`                      | Search word in current buffer |
 | Normal |   `ff`   |              `:Leaderf file<CR>`              |         Search files          |
@@ -142,7 +143,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 ### Single Mappings
 
-|  Mode  |     Operator      |          Equivalent           |          Usage          |
+|  Mode  |     Shortcut      |          Equivalent           |          Usage          |
 | :----: | :---------------: | :---------------------------: | :---------------------: |
 | Normal |    `<LEADER>/`    |  `<Plug>NERDCommenterToggle`  |     Toggle Comment      |
 | Normal |    `<LEADER>e`    |    `:CocCommand explorer`     |        Explorer         |
@@ -174,7 +175,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 `w` is for Window Operations
 
-|  Mode  | Operator |    Equivalent     |               Usage                |
+|  Mode  | Shortcut |    Equivalent     |               Usage                |
 | :----: | :------: | :---------------: | :--------------------------------: |
 | Normal |   `v`    |     `<C-w>v`      |      Split Window Vertically       |
 | Normal |   `h`    |     `<C-w>s`      |     Split Window Horizontally      |
@@ -185,7 +186,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 `t` is for Telescope Search
 
-|  Mode  | Operator |        Equivalent        |     Usage      |
+|  Mode  | Shortcut |        Equivalent        |     Usage      |
 | :----: | :------: | :----------------------: | :------------: |
 | Normal |   `f`    | `:Telescope search_file` |  Search Files  |
 | Normal |   `h`    |  `:Telescope help_tags`  |   Help Tags    |
@@ -196,7 +197,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 `x` is for Terminal Operations
 
-|  Mode  | Operator |        Equivalent         |   Usage    |
+|  Mode  | Shortcut |        Equivalent         |   Usage    |
 | :----: | :------: | :-----------------------: | :--------: |
 | Normal |   `;`    |      `:FloatermNew`       |  Terminal  |
 | Normal |   `d`    | `:FloatermNew lazydocker` | Lazydocker |
@@ -209,7 +210,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 `c` is for coc
 
-|  Mode  | Operator |             Equivalent             |                    Usage                     |
+|  Mode  | Shortcut |             Equivalent             |                    Usage                     |
 | :----: | :------: | :--------------------------------: | :------------------------------------------: |
 | Normal |   `c`    |        `:CocList commands`         |               CocList commands               |
 | Normal |   `o`    |         `:CocList outline`         |               CocList outline                |
@@ -228,7 +229,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 `s` is for General Search (FZF)
 
-|  Mode  | Operator |  Equivalent  |           Usage           |
+|  Mode  | Shortcut |  Equivalent  |           Usage           |
 | :----: | :------: | :----------: | :-----------------------: |
 | Normal |   `/`    |  `:History`  |      Search history       |
 | Normal |   `;`    | `:Commands`  |      Search commands      |
@@ -255,6 +256,32 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal |   `y`    | `:Filetypes` |     Search file types     |
 | Normal |   `z`    |    `:FZF`    |         Open FZF          |
 
+## Markdown Snippets
+
+#### Custom Snippets for Markdown Usage
+
+|  Mode  | Shortcut |                            Usage                             |
+| :----: | :------: | :----------------------------------------------------------: |
+| Insert |   `,f`   |              Go to the next <++> (placeholder)               |
+| Insert |   `,w`   | Go to the next <++> (placeholder) and automatically creates new line |
+
+|  Mode  | Shortcut |        Usage         |
+| :----: | :------: | :------------------: |
+| Insert |   `,n`   |        `---`         |
+| Insert |   `,b`   |    **Bold** text     |
+| Insert |   `,s`   |   ~~Strick~~ text    |
+| Insert |   `,i`   |    *Italic* text     |
+| Insert |   `,d`   | `code block in line` |
+| Insert |   `,c`   |   `block of code`    |
+| Insert |   `,m`   |  `- [ ]` check mark  |
+| Insert |   `,p`   |       Picture        |
+| Insert |   `,a`   |       [Link]()       |
+| Insert |   `,1`   |         # H1         |
+| Insert |   `,2`   |        ## H2         |
+| Insert |   `,3`   |        ### H3        |
+| Insert |   `,4`   |       #### H4        |
+| Insert |   `,l`   |       --------       |
+
 ## Plugins Key Mappings
 
 ### Vim Surround
@@ -263,7 +290,7 @@ Surround.vim is all about "surroundings": parentheses, brackets, quotes, XML tag
 
 Docs: [https://github.com/tpope/vim-surround](https://github.com/tpope/vim-surround)
 
-|  Mode  |      Operator      |              Example              |            Usage             |
+|  Mode  |      Shortcut      |              Example              |            Usage             |
 | :----: | :----------------: | :-------------------------------: | :--------------------------: |
 | Normal | `yss<quote type>`  |               yss"                | Wrap the entire line with "" |
 | Normal | `ysiw<quote type>` |               ysiw"               |      Wrap word with ""       |
@@ -293,7 +320,7 @@ A powerful tool to comment lines
 
 Docs: https://github.com/preservim/nerdcommenter
 
-|  Mode  |      Operator      |                        Usage                         |
+|  Mode  |      Shortcut      |                        Usage                         |
 | :----: | :----------------: | :--------------------------------------------------: |
 | Visual |    `<LEADER>/`     | Toggle comment on the current line or selected block |
 | Visual |    `<LEADER>cc`    |    Comment out the current line or selected block    |
@@ -306,7 +333,7 @@ vim-which-key is vim port of emacs-which-key that displays available keybindings
 
 Docs: https://github.com/liuchengxu/vim-which-key
 
-|  Mode  |  Operator  |        Usage        |
+|  Mode  |  Shortcut  |        Usage        |
 | :----: | :--------: | :-----------------: |
 | Visual | `<LEADER>` | Invoke the menu bar |
 | Normal | `<LEADER>` | Invoke the menu bar |
@@ -317,7 +344,7 @@ Use (Neo)Vim terminal in the floating/popup window.
 
 Docs: [https://github.com/voldikss/vim-floaterm](https://github.com/voldikss/vim-floaterm)
 
-|   Mode   |         Operator         |                    Usage                    |
+|   Mode   |         Shortcut         |                    Usage                    |
 | :------: | :----------------------: | :-----------------------------------------: |
 |  Normal  |       `<LEADER>T`        |     Invoke the floating terminal window     |
 | Terminal |           `X`            |      Hide the floating terminal window      |
@@ -329,7 +356,7 @@ Blazing fast minimap for vim, powered by code-minimap written in Rust
 
 Docs: [https://github.com/wfxr/minimap.vim](https://github.com/wfxr/minimap.vim)
 
-|  Mode  |  Operator   |                 Usage                 |
+|  Mode  |  Shortcut   |                 Usage                 |
 | :----: | :---------: | :-----------------------------------: |
 | Normal | `<LEADER>m` | Toggle the mini-map on the right side |
 
@@ -339,7 +366,7 @@ An efficient fuzzy finder that helps to locate files, buffers, mrus, gtags, etc.
 
 Docs: [https://github.com/Yggdroot/LeaderF](https://github.com/Yggdroot/LeaderF)
 
-|  Mode  | Operator |          Usage          |
+|  Mode  | Shortcut |          Usage          |
 | :----: | :------: | :---------------------: |
 | Normal |   `ff`   |      Search files       |
 | Normal |   `fs`   | Search content in lines |
@@ -351,7 +378,7 @@ The plug-in visualizes undo history and makes it easier to browse and switch bet
 
 Docs: [https://github.com/mbbill/undotree](https://github.com/mbbill/undotree)
 
-|  Mode  |  Operator   |      Usage       |
+|  Mode  |  Shortcut   |      Usage       |
 | :----: | :---------: | :--------------: |
 | Normal | `<LEADER>u` | Toggle Undo Tree |
 
@@ -361,7 +388,7 @@ The NERDTree is a file system explorer for the Vim editor. Using this plugin, us
 
 Docs: [https://github.com/preservim/nerdtree](https://github.com/preservim/nerdtree)
 
-|  Mode  |  Operator   |      Usage      |
+|  Mode  |  Shortcut   |      Usage      |
 | :----: | :---------: | :-------------: |
 | Normal |   `<C-n>`   | Toggle NERDTree |
 | Normal | `<LEADER>n` | Toggle NERDTree |
@@ -372,7 +399,7 @@ Sometimes, it's useful to line up text. Naturally, it's nicer to have the comput
 
 Docs: [https://github.com/godlygeek/tabular](https://github.com/godlygeek/tabular)
 
-|  Mode  | Operator |                   Usage                   |
+|  Mode  | Shortcut |                   Usage                   |
 | :----: | :------: | :---------------------------------------: |
 | Visual |   `tb`   | Format a block of text in certain pattern |
 
@@ -382,5 +409,4 @@ Make your Vim/Neovim as smart as VSCode
 
 Docs: [https://github.com/neoclide/coc.nvim](https://github.com/neoclide/coc.nvim)
 
-Check reference @ [Leader Key Mappings](#leader-key-mappings)
-
+Check reference @ [Leader Key Mappings
