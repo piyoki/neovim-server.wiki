@@ -5,6 +5,7 @@
   * [Flags and Parameters](#flags-and-parameters)
   * [Volume Mount](#volume-mount)
 * [Basic Usage](#basic-usage)
+  * [Leader Key](#leader-key)
   * [Save, Quit, and Reload](#save-quit-and-reload)
   * [Navigation](#navigation)
   * [Search](#search)
