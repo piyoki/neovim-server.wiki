@@ -1,4 +1,4 @@
-☁️ Neovim-Server is mostly written in TypeScript and VimScript, and it is compiled in a containerized environment.
+☁️ Neovim-Server is mostly written in TypeScript and VimScript, and it is compiled in a containerized environment
 
 ## [Installation](https://github.com/yqlbu/neovim-server/wiki/Installation)
 
