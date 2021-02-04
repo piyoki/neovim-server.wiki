@@ -271,9 +271,9 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Insert |   `,b`   |    **Bold** text     |
 | Insert |   `,s`   |   ~~Strick~~ text    |
 | Insert |   `,i`   |    *Italic* text     |
-| Insert |   `,d`   | `code block in line` |
-| Insert |   `,c`   |   `block of code`    |
-| Insert |   `,m`   |  `- [ ]` check mark  |
+| Insert |   `,d`   | `Code block in line` |
+| Insert |   `,c`   |   `Block of code`    |
+| Insert |   `,m`   |  `- [ ]` Check mark  |
 | Insert |   `,p`   |       Picture        |
 | Insert |   `,a`   |       [Link]()       |
 | Insert |   `,1`   |         # H1         |
@@ -286,7 +286,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 ### Vim Surround
 
-Surround.vim is all about "surroundings": parentheses, brackets, quotes, XML tags, and more. The plugin provides mappings to easily delete, change and add such surroundings in pairs
+> Surround.vim is all about "surroundings": parentheses, brackets, quotes, XML tags, and more. The plugin provides mappings to easily delete, change and add such surroundings in pairs
 
 Docs: [https://github.com/tpope/vim-surround](https://github.com/tpope/vim-surround)
 
@@ -300,7 +300,7 @@ Docs: [https://github.com/tpope/vim-surround](https://github.com/tpope/vim-surro
 
 ### Rnvimr (Ranger)
 
-Rnvimr is a NeoVim plugin that allows you to use Ranger in a floating window.
+> Rnvimr is a NeoVim plugin that allows you to use Ranger in a floating window.
 
 Docs: [https://github.com/kevinhwang91/rnvimr](https://github.com/kevinhwang91/rnvimr)
 
@@ -316,7 +316,7 @@ Docs: [https://github.com/kevinhwang91/rnvimr](https://github.com/kevinhwang91/r
 
 ### NERD Commenter
 
-A powerful tool to comment lines
+> A powerful tool to comment lines
 
 Docs: https://github.com/preservim/nerdcommenter
 
@@ -329,7 +329,7 @@ Docs: https://github.com/preservim/nerdcommenter
 
 ### Which Key
 
-vim-which-key is vim port of emacs-which-key that displays available keybindings in a popup
+> vim-which-key is vim port of emacs-which-key that displays available keybindings in a popup
 
 Docs: https://github.com/liuchengxu/vim-which-key
 
@@ -340,7 +340,7 @@ Docs: https://github.com/liuchengxu/vim-which-key
 
 ### Float Term
 
-Use (Neo)Vim terminal in the floating/popup window.
+> Use (Neo)Vim terminal in the floating/popup window.
 
 Docs: [https://github.com/voldikss/vim-floaterm](https://github.com/voldikss/vim-floaterm)
 
@@ -352,7 +352,7 @@ Docs: [https://github.com/voldikss/vim-floaterm](https://github.com/voldikss/vim
 
 ### Minimap
 
-Blazing fast minimap for vim, powered by code-minimap written in Rust
+> Blazing fast minimap for vim, powered by code-minimap written in Rust
 
 Docs: [https://github.com/wfxr/minimap.vim](https://github.com/wfxr/minimap.vim)
 
@@ -362,7 +362,7 @@ Docs: [https://github.com/wfxr/minimap.vim](https://github.com/wfxr/minimap.vim)
 
 ### LeaderF
 
-An efficient fuzzy finder that helps to locate files, buffers, mrus, gtags, etc. on the fly
+> An efficient fuzzy finder that helps to locate files, buffers, mrus, gtags, etc. on the fly
 
 Docs: [https://github.com/Yggdroot/LeaderF](https://github.com/Yggdroot/LeaderF)
 
@@ -374,7 +374,7 @@ Docs: [https://github.com/Yggdroot/LeaderF](https://github.com/Yggdroot/LeaderF)
 
 ### Undo Tree
 
-The plug-in visualizes undo history and makes it easier to browse and switch between different undo branches
+> The plug-in visualizes undo history and makes it easier to browse and switch between different undo branches
 
 Docs: [https://github.com/mbbill/undotree](https://github.com/mbbill/undotree)
 
@@ -384,7 +384,7 @@ Docs: [https://github.com/mbbill/undotree](https://github.com/mbbill/undotree)
 
 ### NERDTree
 
-The NERDTree is a file system explorer for the Vim editor. Using this plugin, users can visually browse complex directory hierarchies, quickly open files for reading or editing, and perform basic file system operations
+> The NERDTree is a file system explorer for the Vim editor. Using this plugin, users can visually browse complex directory hierarchies, quickly open files for reading or editing, and perform basic file system operations
 
 Docs: [https://github.com/preservim/nerdtree](https://github.com/preservim/nerdtree)
 
@@ -395,7 +395,7 @@ Docs: [https://github.com/preservim/nerdtree](https://github.com/preservim/nerdt
 
 ### Tabular
 
-Sometimes, it's useful to line up text. Naturally, it's nicer to have the computer do this for you, since aligning things by hand quickly becomes unpleasant. While there are other plugins for aligning text, the ones I've tried are either impossibly difficult to understand and use, or too simplistic to handle complicated tasks. This plugin aims to make the easy things easy and the hard things possible, without providing an unnecessarily obtuse interface. It's still a work in progress, and criticisms are welcome.
+> Sometimes, it's useful to line up text. Naturally, it's nicer to have the computer do this for you, since aligning things by hand quickly becomes unpleasant. While there are other plugins for aligning text, the ones I've tried are either impossibly difficult to understand and use, or too simplistic to handle complicated tasks. This plugin aims to make the easy things easy and the hard things possible, without providing an unnecessarily obtuse interface. It's still a work in progress, and criticisms are welcome.
 
 Docs: [https://github.com/godlygeek/tabular](https://github.com/godlygeek/tabular)
 
@@ -405,7 +405,7 @@ Docs: [https://github.com/godlygeek/tabular](https://github.com/godlygeek/tabula
 
 #### Coc
 
-Make your Vim/Neovim as smart as VSCode
+> Make your Vim/Neovim as smart as VSCode
 
 Docs: [https://github.com/neoclide/coc.nvim](https://github.com/neoclide/coc.nvim)
 
