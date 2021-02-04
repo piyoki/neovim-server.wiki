@@ -53,6 +53,8 @@ Notes:
 
 - Wait for a couple seconds until the container finishes its bootstrap process, then visit `http://localhost:6080/wetty`
 - You may check the log by running `docker logs nvim-server`
+- After logging in with `username` and `password` in the web console, type `vim` to finish the initial setup
+- For the first launch, NeoVim will install the coc-extensions defined in [coc.settings](https://github.com/yqlbu/neovim-server/blob/master/nvim/coc-settings.json). You may also download additional coc-extensions followed by the [instructions](https://github.com/neoclide/coc.nvim/wiki/Using-coc-extensions)
 
 ### Flags and Parameters
 
