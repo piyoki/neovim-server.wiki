@@ -26,3 +26,5 @@
 * [Modify Key Bindings]()
 
 ## [F.A.Q](https://github.com/yqlbu/neovim-server/wiki/F.A.Q)
+
+Coming soon ...
