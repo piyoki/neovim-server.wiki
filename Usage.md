@@ -68,13 +68,32 @@ Notes:
 
 ### Volume Mount
 
+You may bind directories inside the container to directories on the host machine so that data can be preserved not limited to the life cycle of the container. By default, `/config` and `/workspace` are recommended be bound. To learn more about Docker Volume, you may check out the official sites [HERE](https://docs.docker.com/storage/volumes/)
 
+To mount directory other than `/config` and `/workspace` , simply pass additional `-v` flag to spin up the container instance
 
 ## Basic Usage
 
+Notes:
+
+* The NeoVim Server container ships with a set of key bindings or shortcuts to acclerate working efficiency. To review all shortcuts, please check out the [Cheat Sheet Page](https://github.com/yqlbu/neovim-server/wiki/cheat-sheet)
+* The `<LEADER>`key is defined  as `<SPACE>` by default, `<SPACE>` will be referred to `<LEADER>`key below
+
 ### Save, Quit, and Reload
 
+* By default, `S`, `Q`, and `R` are the shortcuts for Save, Quit, and Reload
+
+* In `Insert` mode, type `jj` will go back to `Normal` mode and save the previous edit history
+
+![]()
+
 ### Navigation
+
+* `h`, `j`, `k` , and `l` represent the arrow keys `←`, `↓`, `↑`, and `→` in vim
+* `H` to move cursor to the previous word; `J` to move cursor 5 lines backward; `K` to move cursor 5 lines upward; `L` to move cursor to the next word
+* `<Ctr> + e` to move cursor to the end of the line; `<Ctr> + a` to move cursor to the beginning of the line
+
+![]()
 
 ### Search
 
