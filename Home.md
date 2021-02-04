@@ -11,8 +11,9 @@
 ## [Usage](https://github.com/yqlbu/neovim-server/wiki/Usage)
 
 * [Instantiation](https://github.com/yqlbu/neovim-server/wiki/Usage#instantiation)
-* [Extensions Usage](https://github.com/yqlbu/neovim-server/wiki/Usage#extensions-usage)
+* [Basic Usage](https://github.com/yqlbu/neovim-server/wiki/Usage#basic-usage)
 * [File Manager](https://github.com/yqlbu/neovim-server/wiki/Usage#file-manager)
+* [Extensions Usage](https://github.com/yqlbu/neovim-server/wiki/Usage#extensions-usage)
 * [Markdown Support](https://github.com/yqlbu/neovim-server/wiki/Usage#markdown-support)
 
 ## [Cheat Sheet](https://github.com/yqlbu/neovim-server/wiki/cheat-sheet)
