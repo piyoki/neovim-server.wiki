@@ -1,3 +1,5 @@
+## Table of Contents
+
 * [Basic Key Mappings](#basic-key-mappings)
   * [Save, Quit, and Reload](#save-quit-and-reload)
   * [File Navigation](#file-navigation)
