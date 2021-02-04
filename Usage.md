@@ -77,7 +77,10 @@ To mount directory other than `/config` and `/workspace` , simply pass additiona
 Notes:
 
 * The NeoVim Server container ships with a set of key bindings or shortcuts to acclerate working efficiency. To review all shortcuts, please check out the [Cheat Sheet Page](https://github.com/yqlbu/neovim-server/wiki/cheat-sheet)
-* The `<LEADER>`key is defined  as `<SPACE>` by default, `<SPACE>` will be referred to `<LEADER>`key below
+
+### Leader Key
+
+The `<LEADER>`key is defined  as `<SPACE>` by default, `<SPACE>` will be referred to `<LEADER>`key below
 
 ### Save, Quit, and Reload
 
