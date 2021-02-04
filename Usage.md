@@ -1,4 +1,4 @@
-## Contents
+## Table of Contents
 
 * [Environment Variables](#environment-varuables)
 * [Extensions Usage](#extensions-usage)
@@ -9,4 +9,3 @@
 ## Extensions Usage
 
 ## Markdown Support
-
