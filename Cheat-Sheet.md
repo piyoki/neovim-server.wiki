@@ -2,7 +2,7 @@
 
 * [Basic Key Mappings](#basic-key-mappings)
   * [Save, Quit, and Reload](#save-quit-and-reload)
-  * [File Navigation](#file-navigation)
+  * [Navigation](#navigation)
   * [Comment](#comment-nerd-commenter-plugin)
   * [Indentation](#indentation)
   * [Utilities](#utilities)
@@ -46,7 +46,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal |   `R`    | `:source $MYVIMRC` |    Reload neovim config     |
 | Insert |   `jj`   |     `<Esc>:w`      |  Quit insert mode and save  |
 
-#### File Navigation
+#### Navigation
 
 |  Mode  | Shortcut | Equivalent |                      Usage                       |
 | :----: | :------: | :--------: | :----------------------------------------------: |
@@ -405,10 +405,11 @@ Docs: [https://github.com/godlygeek/tabular](https://github.com/godlygeek/tabula
 | :----: | :------: | :---------------------------------------: |
 | Visual |   `tb`   | Format a block of text in certain pattern |
 
-#### Coc
+### Coc
 
 > Make your Vim/Neovim as smart as VSCode
 
 Docs: [https://github.com/neoclide/coc.nvim](https://github.com/neoclide/coc.nvim)
 
-Check reference @ [Leader Key Mappings
+Check reference @ [Leader Key Mappings](#leader-key-mappings)
+
