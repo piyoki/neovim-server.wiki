@@ -1,3 +1,9 @@
+## Table of Contents
+
+* [Requirements](#requirements)
+* [Install Neovim Server](#install-neovim-server)
+* [Build Container Image Manually](#build-container-image-manually)
+
 ## Requirements
 
 * `Docker` >= 19.03
