@@ -2,6 +2,7 @@
 
 * [Instantiation](#instantiation)
 * [Extensions Usage](#extensions-usage)
+* [File Manager](#file-manager)
 * [Markdown Support](#markdown-support)
 
 ## Instantiation
@@ -42,6 +43,8 @@ Notes:
 |   SECRET   |       Password for login        |
 
 ## Extensions Usage
+
+## File Manager
 
 ## Markdown Support
 
