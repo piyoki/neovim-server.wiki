@@ -15,6 +15,7 @@
 
 * [Basic Key Mappings](https://github.com/yqlbu/neovim-server/wiki/Cheat-sheet#basic-key-mappings)
 * [Leader Key Mappings](https://github.com/yqlbu/neovim-server/wiki/Cheat-sheet#leader-key-mappings)
+* [Markdown Snippets](https://github.com/yqlbu/neovim-server/wiki/Cheat-Sheet#markdown-snippets)
 * [Plugins Key Mappings](https://github.com/yqlbu/neovim-server/wiki/Cheat-sheet#plugins-key-mappings)
 
 ## [Customization](https://github.com/yqlbu/neovim-server/wiki/Customization)
