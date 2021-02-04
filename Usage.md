@@ -1,9 +1,17 @@
 ## Table of Contents
 
 * [Instantiation](#instantiation)
+  * [Launch](#launch)
+  * [Flags and Parameters](#flags-and-parameters)
+  * [Volume Mount](#volume-mount)
+* [Basic Usage](#basic-usage)
 * [Extensions Usage](#extensions-usage)
 * [File Manager](#file-manager)
 * [Markdown Support](#markdown-support)
+
+[TOC]
+
+
 
 ## Instantiation
 
@@ -42,9 +50,52 @@ Notes:
 |    USER    |       Username for login        |
 |   SECRET   |       Password for login        |
 
-## Extensions Usage
+### Volume Mount
+
+
+
+## Basic Usage
+
+### Save, Quit, and Reload
+
+### Navigation
+
+### Search
+
+### Comment
+
+### Indentation
+
+### Window Management
+
+### Tab Management
+
+### Buffer Management
 
 ## File Manager
 
-## Markdown Support
+## Extensions Usage
 
+### NERD Tree
+
+### Rnvimr
+
+### Which Key
+
+### Float Term
+
+### Minimap
+
+### LeaderF
+
+### Telescope
+
+### Undo Tree
+
+### Tabular
+
+### Vim Surround
+
+### Coc
+
+## Markdown Support
