@@ -51,7 +51,7 @@ docker run -d \
 
 Notes:
 
-- Wait for a couple seconds until the container finishes its bootstrap process, then visit `http://localhost:6080/wetty`
+- Wait for a couple of seconds until the container finishes its bootstrap process, then visit `http://localhost:6080/wetty`
 - You may check the log by running `docker logs nvim-server`
 - After logging in with `username` and `password` in the web console, type `vim` to finish the initial setup
 - For the first launch, NeoVim will install the coc-extensions defined in [coc.settings](https://github.com/yqlbu/neovim-server/blob/master/nvim/coc-settings.json). You may also download additional coc-extensions followed by the [instructions](https://github.com/neoclide/coc.nvim/wiki/Using-coc-extensions)
@@ -71,20 +71,20 @@ Notes:
 
 ### Volume Mount
 
-You may bind directories inside the container to directories on the host machine so that data can be preserved not limited to the life cycle of the container. By default, `/config` and `/workspace` are recommended be bound. To learn more about Docker Volume, you may check out the official sites [HERE](https://docs.docker.com/storage/volumes/)
+You may bind directories inside the container to directories on the host machine so that data can be preserved not limited to the life cycle of the container. By default, `/config` and `/workspace` are recommended to be bound. To learn more about Docker Volume, you may check out the official sites [HERE](https://docs.docker.com/storage/volumes/)
 
-To mount directory other than `/config` and `/workspace` , simply pass additional `-v` flag to spin up the container instance
+To mount directory other than `/config` and `/workspace`, simply pass additional `-v` flag to spin up the container instance
 
 ## Basic Usage
 
 Notes:
 
-* The NeoVim Server container ships with a set of key bindings or shortcuts to acclerate working efficiency. To review all shortcuts, please check out the [Cheat Sheet Page](https://github.com/yqlbu/neovim-server/wiki/cheat-sheet)
+* The NeoVim Server container ships with a set of key bindings or shortcuts to accelerate working efficiency. To review all shortcuts, please check out the [Cheat Sheet Page](https://github.com/yqlbu/neovim-server/wiki/cheat-sheet)
 * If you wish to add/remove the default key bindings to adjust your need, please check out the [Customize Key Bindings Page](https://github.com/yqlbu/neovim-server/wiki/Customization#customize-key-bindings)
 
 ### Leader Key
 
-The `<LEADER>`key is defined  as `<SPACE>` by default, `<SPACE>` will be referred to `<LEADER>`key below
+The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referred to `<LEADER>`key below
 
 ### Save, Quit, and Reload
 
@@ -92,11 +92,9 @@ The `<LEADER>`key is defined  as `<SPACE>` by default, `<SPACE>` will be referre
 
 * In `Insert` mode, type `jj` will go back to `Normal` mode and save the previous edit history
 
-![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23navigationNavigation.gif)
-
 ### Navigation
 
-* `h`, `j`, `k` , and `l` represent the arrow keys `←`, `↓`, `↑`, and `→` in vim
+* `h`, `j`, `k`, and `l` represent the arrow keys `←`, `↓`, `↑`, and `→` in vim
 * `H` to move cursor to the previous word; `J` to move cursor 5 lines backward; `K` to move cursor 5 lines upward; `L` to move cursor to the next word
 * `<Ctr> + e` to move cursor to the end of the line; `<Ctr> + a` to move cursor to the beginning of the line
 
