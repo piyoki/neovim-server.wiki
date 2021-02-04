@@ -10,7 +10,7 @@
 
 ## [Usage](https://github.com/yqlbu/neovim-server/wiki/Usage)
 
-* [Environment Variables](https://github.com/yqlbu/neovim-server/wiki/Usage#environment-variables)
+* [Instantiation](https://github.com/yqlbu/neovim-server/wiki/Usage#instantiation)
 * [Extensions Usage](https://github.com/yqlbu/neovim-server/wiki/Usage#extensions-usage)
 * [Markdown Support](https://github.com/yqlbu/neovim-server/wiki/Usage#markdown-support)
 
