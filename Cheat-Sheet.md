@@ -141,7 +141,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
  Notes:
 
-* The `<LEADER>`key is defined  as `<SPACE>` by default, `<SPACE>` will be referred to `<LEADER>`key below
+* The `<LEADER>`key is defined  as `<SPACE>` by default
 * Use `Which-Key` bindings by default
 * You may modify the key-bindings to adjust your need. The configuration file can be found in `$HOME/.config/keys/which-key.vim` inside the container
 
