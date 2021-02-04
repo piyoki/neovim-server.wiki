@@ -92,7 +92,7 @@ The `<LEADER>`key is defined  as `<SPACE>` by default, `<SPACE>` will be referre
 
 * In `Insert` mode, type `jj` will go back to `Normal` mode and save the previous edit history
 
-![]()
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23navigationNavigation.gif)
 
 ### Navigation
 
