@@ -5,13 +5,29 @@
   * [Flags and Parameters](#flags-and-parameters)
   * [Volume Mount](#volume-mount)
 * [Basic Usage](#basic-usage)
-* [Extensions Usage](#extensions-usage)
+  * [Save, Quit, and Reload](#save-quit-and-reload)
+  * [Navigation](#navigation)
+  * [Search](#search)
+  * [Comment](#comment)
+  * [Indentation](#indentation)
+  * [Window Management](#window-management)
+  * [Tab Management](#tab-management)
+  * [Buffer Management](#buffer-management)
 * [File Manager](#file-manager)
+* [Extensions Usage](#extensions-usage)
+  * [NERD Tree](#nerd-tree)
+  * [Rnvimr](#rnvimr)
+  * [Which Key](#which-key)
+  * [Float Term](#float-term)
+  * [Minimap](#minimap)
+  * [LeaderF](#leaderf)
+  * [Telescope](#telescope)
+  * [Undo Tree](#undo-tree)
+  * [Tabular](#tabular)
+  * [Vim Surround](#vim-surround)
+  * [Coc](#coc)
 * [Markdown Support](#markdown-support)
-
-[TOC]
-
-
+  * [Custom Snippets](#custom-snippets)
 
 ## Instantiation
 
@@ -99,3 +115,5 @@ Notes:
 ### Coc
 
 ## Markdown Support
+
+### Custom Snippets
