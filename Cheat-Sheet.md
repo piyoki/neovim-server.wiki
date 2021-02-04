@@ -51,8 +51,8 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 |  Mode  | Shortcut | Equivalent |                      Usage                       |
 | :----: | :------: | :--------: | :----------------------------------------------: |
-| Normal |   `J`    |    `5j`    |             Move cursor 5 lines down             |
-| Normal |   `K`    |    `5k`    |              Move cursor 5 lines up              |
+| Normal |   `J`    |    `5j`    |           Move cursor 5 lines downward           |
+| Normal |   `K`    |    `5k`    |            Move cursor 5 lines upward            |
 | Normal |   `L`    |    `w`     |           Move cursor to the next word           |
 | Normal |   `H`    |    `b`     |         Move cursor to the previous word         |
 | Normal |   `=`    |    `n`     |                   Next result                    |
@@ -141,6 +141,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
  Notes:
 
+* The `<LEADER>`key is defined  as `<SPACE>` by default, `<SPACE>` will be referred to `<LEADER>`key below
 * Use `Which-Key` bindings by default
 * You may modify the key-bindings to adjust your need. The configuration file can be found in `$HOME/.config/keys/which-key.vim` inside the container
 
@@ -412,5 +413,4 @@ Docs: [https://github.com/godlygeek/tabular](https://github.com/godlygeek/tabula
 
 Docs: [https://github.com/neoclide/coc.nvim](https://github.com/neoclide/coc.nvim)
 
-Check reference @ [Leader Key Mappings](#leader-key-mappings)
-
+Check reference @ [Leader Key Mappings
