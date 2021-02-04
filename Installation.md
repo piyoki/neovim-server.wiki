@@ -1,5 +1,3 @@
-☁️ Neovim-Server is mostly written in TypeScript and is compiled in a containerized environment.
-
 ## Requirements
 
 * `Docker` >= 19.03
