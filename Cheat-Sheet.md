@@ -12,6 +12,7 @@
   * [Single Mappings](#single-mappings)
   * [Combination Mappings](#combination-mappings)
 * [Markdown Snippets](#markdown-snippets)
+  * [Custom Snippets](#custom-snippets)
 * [Plugins Key Mappings](#plugins-key-mappings)
   * [Vim Surround](#vim-surround)
   * [Rnvimr](#rnvimr-ranger)
@@ -260,7 +261,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 ## Markdown Snippets
 
-#### Custom Snippets for Markdown Usage
+### Custom Snippets
 
 |  Mode  | Shortcut |                            Usage                             |
 | :----: | :------: | :----------------------------------------------------------: |
