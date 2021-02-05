@@ -27,6 +27,8 @@
 
 * [Customize Key Bindings](https://github.com/yqlbu/neovim-server/wiki/Customization#customize-key-binginds)
 
+## [Demo](https://github.com/yqlbu/neovim-server/wiki/Demo)
+
 ## [F.A.Q](https://github.com/yqlbu/neovim-server/wiki/F.A.Q)
 
 Coming soon ...
