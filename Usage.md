@@ -96,8 +96,8 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 ### Navigation
 
 * `h`, `j`, `k`, and `l` represent the arrow keys `←`, `↓`, `↑`, and `→` in vim
-* Use `H` to move cursor to the previous word; `J` to move cursor 5 lines backward; `K` to move cursor 5 lines upward; `L` to move cursor to the next word
-* Use `<Ctr> + e` to move cursor to the end of the line; `<Ctr> + a` to move cursor to the beginning of the line
+* Use`H` to move cursor to the previous word; `J` to move cursor 5 lines backward; `K` to move cursor 5 lines upward; `L` to move cursor to the next word
+* `<Ctr> + e` to move cursor to the end of the line; `<Ctr> + a` to move cursor to the beginning of the line
 * To learn more navigation shortcuts, please visit [HERE](https://github.com/yqlbu/neovim-server/wiki/cheat-sheet#navigation)
 
 ![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23navigationNavigation.gifnavigation.gif)
@@ -119,6 +119,12 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 ![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23commenter.gif)
 
 ### Indentation
+
+* In `Normal` mode, use `>>` and `<<` to indent and unindent the current line
+* In `Visual` mode, use `<TAB>` and `<Shift><TAB>` to indent and unindent the current line or the selected block of lines
+* In `Insert` mode, use `<TAB>` and `<Shift><TAB>` to indent and unindent the current line
+
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23indentation.gif)
 
 ### Window Management
 
