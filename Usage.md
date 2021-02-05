@@ -100,6 +100,8 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 
 ![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23navigationNavigation.gif)
 
+![](https://media.giphy.com/media/gK9LfvTWfRvNq88ixA/giphy.gif)
+
 ### Search
 
 ### Comment
