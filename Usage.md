@@ -109,7 +109,7 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 * You may modify the shortcuts in `/config/nvim/keys/mappings.vim` to adjust your need
 * To learn more shortcuts about `LeaderF`, `FZF`, and `Telescope` Plugins, please visit [HERE](https://github.com/yqlbu/neovim-server/wiki/cheat-sheet)
 
-![]()
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23searching.gif)
 
 ### Comment
 
