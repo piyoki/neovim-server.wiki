@@ -89,7 +89,6 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 ### Save, Quit, and Reload
 
 * By default, `S`, `Q`, and `R` are the shortcuts for Save, Quit, and Reload
-
 * In `Insert` mode, type `jj` will go back to `Normal` mode and save the previous edit history
 
 ![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23save_quit_reload.gif)
@@ -97,14 +96,27 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 ### Navigation
 
 * `h`, `j`, `k`, and `l` represent the arrow keys `←`, `↓`, `↑`, and `→` in vim
-* `H` to move cursor to the previous word; `J` to move cursor 5 lines backward; `K` to move cursor 5 lines upward; `L` to move cursor to the next word
-* `<Ctr> + e` to move cursor to the end of the line; `<Ctr> + a` to move cursor to the beginning of the line
+* Use `H` to move cursor to the previous word; `J` to move cursor 5 lines backward; `K` to move cursor 5 lines upward; `L` to move cursor to the next word
+* Use `<Ctr> + e` to move cursor to the end of the line; `<Ctr> + a` to move cursor to the beginning of the line
+* To learn more navigation shortcuts, please visit [HERE](https://github.com/yqlbu/neovim-server/wiki/cheat-sheet#navigation)
 
 ![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23navigationNavigation.gifnavigation.gif)
 
 ### Search
 
+* There are multiple ways to perform searching in `NeoVim Server`: `LeaderF` Plugin(recommended), `FZF` Plugin, `Telescope` Plugin, and the `default searching` offered by Vim
+* Use `/` to search word in current buffer, `ff`to search files, `fs` to search content in lines, and `fb` to search buffers with [LeaderF](https://github.com/Yggdroot/LeaderF)
+* You may modify the shortcuts in `/config/nvim/keys/mappings.vim` to adjust your need
+* To learn more shortcuts about `LeaderF`, `FZF`, and `Telescope` Plugins, please visit [HERE](https://github.com/yqlbu/neovim-server/wiki/cheat-sheet)
+
+![]()
+
 ### Comment
+
+* To achieve the commenter functionality, `NeoVim Server` uses [NERD Commenter](https://github.com/preservim/nerdcommenter) by default
+* Use `<LEADER>/` in both `Visual` and `Normal` modes to toggle comment on the current line or selected block
+
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23commenter.gif)
 
 ### Indentation
 
