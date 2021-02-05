@@ -105,7 +105,7 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 ### Search
 
 * There are multiple ways to perform searching in `NeoVim Server`: `LeaderF` Plugin(recommended), `FZF` Plugin, `Telescope` Plugin, and the `default searching` offered by Vim
-* Use `/` to search word in current buffer, `ff`to search files, `fs` to search content in lines, and `fb` to search buffers with [LeaderF](https://github.com/Yggdroot/LeaderF)； use `<TAB>` to toggle between the `insert` mode and `select` mode
+* Use `/` to search word in the current buffer, `ff`to search files, `fs` to search content in lines, and `fb` to search buffers with [LeaderF](https://github.com/Yggdroot/LeaderF)； use `<TAB>` to toggle between the `insert` mode and `select` mode
 * You may modify the shortcuts in `/config/nvim/keys/mappings.vim` to adjust your need
 * To learn more shortcuts about `LeaderF`, `FZF`, and `Telescope` Plugins, please visit [HERE](https://github.com/yqlbu/neovim-server/wiki/cheat-sheet)
 
@@ -128,7 +128,15 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 
 ### Window Management
 
+- Use `sr` to split window vertically and focus on the right window
+- Use `sl` to split window vertically and focus on the left window
+- Use `su` to split window horizontally and focus on the top window
+- Use `sb` to split window horizontally and focus on the bottom window
+- Use `<LEADER> + Arrow` to adjust the window size respectively
+- Use `<LEADER>+ hjkl` to switch focus to different window
+- Use `Q` to close the current focused window
 
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23window_management.gif)
 
 ### Tab Management
 
@@ -139,6 +147,12 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 ![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23tab_management.gif)
 
 ### Buffer Management
+
+- Use `<TAB>` and `<Shift><TAB>` to jump to the next and previous buffer
+- Use `<Ctl> + I` and `<Ctl> + o` to jump to the next and previous position in the jump list
+- Use `fb` to list and manage the buffer list
+
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23buffer_management.gif)
 
 ## File Manager
 
