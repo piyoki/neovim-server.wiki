@@ -105,7 +105,7 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 ### Search
 
 * There are multiple ways to perform searching in `NeoVim Server`: `LeaderF` Plugin(recommended), `FZF` Plugin, `Telescope` Plugin, and the `default searching` offered by Vim
-* Use `/` to search word in current buffer, `ff`to search files, `fs` to search content in lines, and `fb` to search buffers with [LeaderF](https://github.com/Yggdroot/LeaderF)
+* Use `/` to search word in current buffer, `ff`to search files, `fs` to search content in lines, and `fb` to search buffers with [LeaderF](https://github.com/Yggdroot/LeaderF)； use `<TAB>` to toggle between the `insert` mode and `select` mode
 * You may modify the shortcuts in `/config/nvim/keys/mappings.vim` to adjust your need
 * To learn more shortcuts about `LeaderF`, `FZF`, and `Telescope` Plugins, please visit [HERE](https://github.com/yqlbu/neovim-server/wiki/cheat-sheet)
 
