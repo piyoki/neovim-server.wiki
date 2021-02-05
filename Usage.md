@@ -98,7 +98,7 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 * `H` to move cursor to the previous word; `J` to move cursor 5 lines backward; `K` to move cursor 5 lines upward; `L` to move cursor to the next word
 * `<Ctr> + e` to move cursor to the end of the line; `<Ctr> + a` to move cursor to the beginning of the line
 
-![](https://im3.ezgif.com/tmp/ezgif-3-718a9e9251fc.gif)
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23navigationNavigation.gifnavigation.gif)
 
 ### Search
 
