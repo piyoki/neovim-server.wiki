@@ -128,7 +128,15 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 
 ### Window Management
 
+
+
 ### Tab Management
+
+- Use [Rnvimr](#rnvimr) or [NERD Tree](#nerd-tree) Plugins to open files in a new tab
+
+- Use `<LEADER>=` and `<LEADER>-` to switch the next tab and the previous tab
+
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23tab_management.gif)
 
 ### Buffer Management
 
