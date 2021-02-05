@@ -92,6 +92,8 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 
 * In `Insert` mode, type `jj` will go back to `Normal` mode and save the previous edit history
 
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23save_quit_reload.gif)
+
 ### Navigation
 
 * `h`, `j`, `k`, and `l` represent the arrow keys `←`, `↓`, `↑`, and `→` in vim
