@@ -44,6 +44,8 @@ docker run -d \
   -p 8090:8090 \
   -v ~/workspace:/workspace \
   -v /appdata/nvim-server:/config \
+  -e UID=$UID \
+  -e GId=$GID \
   -e TZ=Asia/Shanghai \
   -e USER=<USER> \
   -e SECRET=<PASSWORD> \
