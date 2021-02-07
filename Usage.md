@@ -39,6 +39,7 @@ To spin up the container, simply type the following commands:
 ```bash
 docker run -d \
   --name nvim-server \
+  --restart unless-stopped \
   -p 6080:3000 \
   -p 8090:8090 \
   -v ~/workspace:/workspace \
@@ -58,16 +59,16 @@ Notes:
 
 ### Flags and Parameters
 
-| Parameters |              Usage              |
-| :--------: | :-----------------------------: |
-|    name    |     Name for the container      |
-|    6080    |             Web UI              |
-|    8090    | Instant Markdown Preview Server |
-| /workspace |        Working directory        |
-|  /config   |        Config directory         |
-|     TZ     |            Timezone             |
-|    USER    |       Username for login        |
-|   SECRET   |       Password for login        |
+|            Parameters             |                            Usage                             |
+| :-------------------------------: | :----------------------------------------------------------: |
+|       `--name nvim-server`        |              Specify the name for the container              |
+|          `-p 6080:3000`           |            Map the port for accessing the Web UI             |
+|          `-p 8090:8090`           |     Map the port for the Instant Markdown Preview Server     |
+|    `-v ~/workspace:/workspace`    |                  Map the working directory                   |
+| `-v /appdata/nvim-server:/config` |     Contain all relevant configuration config directory      |
+|           `-e TZ=<TZ>`            |        Specify a timezone to use e.g. `Asia/Shanghai`        |
+|         `-e USER=<USER>`          | Specify the username for user login, default is set to `guest` |
+|       `-e SECRET=<SECRET>`        | Specify the password for user login, default is set to `password` |
 
 ### Volume Mount
 
