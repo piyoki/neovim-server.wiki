@@ -3,6 +3,10 @@
 * [Basic Key Mappings](#basic-key-mappings)
   * [Save, Quit, and Reload](#save-quit-and-reload)
   * [Navigation](#navigation)
+  * [Selection](#selection)
+  * [Register](#register)
+  * [Macro](#macro)
+  * [Substitue Text](#substitute-text)
   * [Comment](#comment-nerd-commenter-plugin)
   * [Indentation](#indentation)
   * [Utilities](#utilities)
@@ -66,6 +70,40 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Visual | `<C-a>`  |    `0`     | Move cursor to the beginning of the current line |
 | Insert | `<C-e>`  |    `$`     |    Move cursor to the end of the current line    |
 | Insert | `<C-a>`  |    `0`     | Move cursor to the beginning of the current line |
+
+####  Selection
+
+|  Mode  | Shortcut | Equivalent |                   Usage                    |
+| :----: | :------: | :--------: | :----------------------------------------: |
+| Visual |   `w`    |    `w`     |            Select the next word            |
+| Visual |   `b`    |    `b`     |          Select the previous word          |
+| Visual |   `iw`   |    `iw`    |            Select the next word            |
+| Visual |   `i"`   |    `i"`    | Select the string inside "", excluding  "" |
+| Visual |   `a"`   |    `a"`    | Select the string inside "", including  "" |
+| Normal |  `ggVG`  |   `ggVG`   |             Select all content             |
+
+#### Register
+
+|  Mode  | Shortcut | Equivalent |                            Usage                             |
+| :----: | :------: | :--------: | :----------------------------------------------------------: |
+| Normal | `"q5yy`  |   `q5yy`   |     Copy the content in the next 3 line to register `q`      |
+| Normal |  `"qp`   |   `"qp`    |           Paste the content from the register `q`            |
+| Normal |  `"Qyy`  |   `"Qyy`   | Add the content in the current line to the existing register `q` |
+
+#### Macro
+
+|  Mode  |             Shortcut              |            Equivalent             |               Usage                |
+| :----: | :-------------------------------: | :-------------------------------: | :--------------------------------: |
+| Normal | `q<Number or Letter>0<Content>0j` | `q<Number or Letter>0<Content>0j` |        Start recoding Marco        |
+| Normal |                `q`                |                `q`                |         End recoding Macro         |
+| Normal |       `@<Number or Letter>`       |       `@<Number or Letter>`       |      Play the recorded Macro       |
+| Normal |           `<Number>@@`            |           `<Number>@@`            | Play N times of the previous Macro |
+
+#### Substitute Text
+
+|  Mode  |      Shortcut      |     Equivalent     |                            Usage                             |
+| :----: | :----------------: | :----------------: | :----------------------------------------------------------: |
+| Visual | `:s/{old}/{new}/g` | `:s/{old}/{new}/g` | Substitute target text to the new text in the current selected line/block of lines |
 
 #### Comment (NERD Commenter Plugin)
 
