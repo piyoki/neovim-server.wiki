@@ -25,6 +25,7 @@
   * [NERDTree](#nerdtree)
   * [Tabular](#tabular)
   * [Coc](#coc)
+  * [Lazygit](#lazygit)
 
 ## Basic Key Mappings
 
@@ -60,11 +61,11 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal |   `G`    |    `G`     |      Move cursor the last line of the file       |
 | Normal |   `gg`   |    `gg`    |    Move cursor to the first line of the file     |
 | Normal | `<C-e>`  |    `$`     |    Move cursor to the end of the current line    |
-| Normal | `<C-a>`  |    `^`     | Move cursor to the beginning of the current line |
+| Normal | `<C-a>`  |    `0`     | Move cursor to the beginning of the current line |
 | Visual | `<C-e>`  |    `$`     |    Move cursor to the end of the current line    |
-| Visual | `<C-a>`  |    `^`     | Move cursor to the beginning of the current line |
+| Visual | `<C-a>`  |    `0`     | Move cursor to the beginning of the current line |
 | Insert | `<C-e>`  |    `$`     |    Move cursor to the end of the current line    |
-| Insert | `<C-a>`  |    `^`     | Move cursor to the beginning of the current line |
+| Insert | `<C-a>`  |    `0`     | Move cursor to the beginning of the current line |
 
 #### Comment (NERD Commenter Plugin)
 
@@ -108,7 +109,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal |       `sr`        | `:set splitright<CR>:vsplit<CR>`  |  Split window vertically and focus the right window   |
 | Normal |       `sl`        |  `:nosplitright<CR>:vsplit<CR>`   |   Split window vertically and focus the left window   |
 | Normal |       `su`        | `:set nosplitbelow<CR>:split<CR>` |  Split window horizontally and focus the top window   |
-| Normal |       `sd`        |  `:set splitbelow<CR>:split<CR>`  | Split window horizontally and focus the bottom window |
+| Normal |       `sb`        |  `:set splitbelow<CR>:split<CR>`  | Split window horizontally and focus the bottom window |
 | Normal |       `sh`        |          `<C-w>t<C-w>H`           |          Change split direction horizontally          |
 | Normal |       `sv`        |          `<C-w>t<c-w>K`           |           Change split direction vertically           |
 | Normal |    `<LEADER>h`    |             `<C-w>h`              |             Move focus to the left window             |
@@ -168,6 +169,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal |    `<LEADER>T`    |       `:FloatermToggle`       |        Floaterm         |
 | Normal |    `<LEADER>m`    |               -               |         Minimap         |
 | Normal |    `<LEADER>p`    |               -               |     Prettier Format     |
+| Normal |    `<LEADER>G`    |      `:Floaterm lazygit`      |    Lazygit (Window)     |
 | Normal |  `<LEADER><Up>`   |         `:res+5<CR>`          |          Res+5          |
 | Normal | `<LEADER><Down>`  |         `:res-5<CR>`          |          Res-5          |
 | Normal | `<LEADER><Left>`  |       `:vertical res-5`       |    Vertical Resize-5    |
@@ -392,10 +394,14 @@ Docs: [https://github.com/mbbill/undotree](https://github.com/mbbill/undotree)
 
 Docs: [https://github.com/preservim/nerdtree](https://github.com/preservim/nerdtree)
 
-|  Mode  |  Shortcut   |      Usage      |
-| :----: | :---------: | :-------------: |
-| Normal |   `<C-n>`   | Toggle NERDTree |
-| Normal | `<LEADER>n` | Toggle NERDTree |
+|  Mode  |  Shortcut   |                            Usage                             |
+| :----: | :---------: | :----------------------------------------------------------: |
+| Normal |   `<C-n>`   |                       Toggle NERDTree                        |
+| Normal | `<LEADER>n` |                       Toggle NERDTree                        |
+| Normal |     `t`     |             Open the selected file in a new tab              |
+| Normal |     `s`     |      Open the selected file in a vertical split window       |
+| Normal |     `g`     |     Open the selected file in a horizontal split window      |
+| Normal |     `m`     | Brings up the NERD Tree menu to `add file/dir`; `delete file/dir` |
 
 ### Tabular
 
@@ -413,4 +419,16 @@ Docs: [https://github.com/godlygeek/tabular](https://github.com/godlygeek/tabula
 
 Docs: [https://github.com/neoclide/coc.nvim](https://github.com/neoclide/coc.nvim)
 
-Check reference @ [Leader Key Mappings
+Check reference @ [Leader Key Mappings](#leader-key-mappings)
+
+### Lazygit
+
+> A simple terminal UI for git commands, written in Go with the gocui library
+
+Docs: https://github.com/jesseduffield/lazygit
+
+|  Mode  |  Shortcut   |             Usage              |
+| :----: | :---------: | :----------------------------: |
+| Normal | `<LEADER>G` | Open lazygit in a float window |
+| Normal |   `<C-g>`   |   Open lazygit in a new tab    |
+
