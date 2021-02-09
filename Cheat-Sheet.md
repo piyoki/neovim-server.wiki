@@ -78,7 +78,6 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 |  Mode  | Shortcut | Equivalent |                        Usage                        |
 | :----: | :------: | :--------: | :-------------------------------------------------: |
 | Normal |   `ma`   |    `ma`    |          Mark this cursor position as `a`           |
-| Normal |   ``a`   |    ``a`    |           Jump to the cursor position `a`           |
 | Normal |   `'a`   |    `'a`    | Jump to the beginning of the line with position `a` |
 | Normal |  `d'a`   |   `d'a`    |    Delete from current line to line of mark `a`     |
 | Normal |  `c'a`   |   `c'a`    |    Change text from current line to line of `a`     |
