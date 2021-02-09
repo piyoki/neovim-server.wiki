@@ -126,6 +126,12 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 
 ### Substitute
 
+- `Visual` mode only
+
+- Use `:s/{old}/{new}/g` to substitute target text to the new text in the current selected/block of lines
+
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23substitute.gif)
+
 ### Search
 
 * There are multiple ways to perform searching in `NeoVim Server`: `LeaderF` Plugin(recommended), `FZF` Plugin, `Telescope` Plugin, and the `default searching` offered by Vim
