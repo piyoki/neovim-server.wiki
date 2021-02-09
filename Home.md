@@ -1,5 +1,7 @@
 ☁️  Neovim-Server is containerized and mostly written in TypeScript and VimScript
 
+## [Demo](https://github.com/yqlbu/neovim-server/wiki/Demo)
+
 ## [Installation](https://github.com/yqlbu/neovim-server/wiki/Installation)
 
 * [Requirements](https://github.com/yqlbu/neovim-server/wiki/Installation#requirements)
@@ -26,8 +28,6 @@
 ## [Customization](https://github.com/yqlbu/neovim-server/wiki/Customization)
 
 * [Customize Key Bindings](https://github.com/yqlbu/neovim-server/wiki/Customization#customize-key-binginds)
-
-## [Demo](https://github.com/yqlbu/neovim-server/wiki/Demo)
 
 ## [Reference]()
 
