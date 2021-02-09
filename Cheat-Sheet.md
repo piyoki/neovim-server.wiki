@@ -411,7 +411,9 @@ Docs: [https://github.com/voldikss/vim-floaterm](https://github.com/voldikss/vim
 |   Mode   |         Shortcut         |                    Usage                    |
 | :------: | :----------------------: | :-----------------------------------------: |
 |  Normal  |       `<LEADER>T`        |     Invoke the floating terminal window     |
+|  Normal  |         `<Ctl>x`         |     Invoke the floating terminal window     |
 | Terminal |           `X`            |      Hide the floating terminal window      |
+| Terminal |         `<Ctl>x`         |      Hide the floating terminal window      |
 |  Normal  | `:FloatermNew <Program>` | Open a program in the float terminal window |
 
 ### Minimap
