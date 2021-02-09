@@ -111,6 +111,14 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 
 ### Mark
 
+- Use `m<Letter>`, e.g `ma` to mark/unmark the current cursor position as `a`
+- Use `'<Letter>`, e.g `'a` to jump to the beginning of the line with position `a`
+- Use `d'<Letter>`, e.g `d'a` to delete from current line to line of mark `a`
+- Use `c'<Letter>`, e.g `c'a` to change text from current line to line of `a`
+- Use `y'<Letter>`, e.g `y'a` to copy text from current line to line of `a`
+
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23mark.gif)
+
 ### Selection
 
 - `Visual` mode only
