@@ -29,10 +29,11 @@
 
 ## [Demo](https://github.com/yqlbu/neovim-server/wiki/Demo)
 
+## [Reference]()
+
+* [Vim Tutorial](https://www.tutorialspoint.com/vim/vim_macros.htm)
+
 ## [F.A.Q](https://github.com/yqlbu/neovim-server/wiki/F.A.Q)
 
 Coming soon ...
 
-## [Reference]()
-
-* [Vim Tutorial](https://www.tutorialspoint.com/vim/vim_macros.htm)
