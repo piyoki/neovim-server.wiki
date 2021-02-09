@@ -3,6 +3,8 @@
 * [Basic Key Mappings](#basic-key-mappings)
   * [Save, Quit, and Reload](#save-quit-and-reload)
   * [Navigation](#navigation)
+  * [Mark](#mark)
+  * [Increment](#increment)
   * [Selection](#selection)
   * [Register](#register)
   * [Macro](#macro)
@@ -71,6 +73,24 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Insert | `<C-e>`  |    `$`     |    Move cursor to the end of the current line    |
 | Insert | `<C-a>`  |    `0`     | Move cursor to the beginning of the current line |
 
+#### Mark
+
+|  Mode  | Shortcut | Equivalent |                        Usage                        |
+| :----: | :------: | :--------: | :-------------------------------------------------: |
+| Normal |   `ma`   |    `ma`    |          Mark this cursor position as `a`           |
+| Normal |   ``a`   |    ``a`    |           Jump to the cursor position `a`           |
+| Normal |   `'a`   |    `'a`    | Jump to the beginning of the line with position `a` |
+| Normal |  `d'a`   |   `d'a`    |    Delete from current line to line of mark `a`     |
+| Normal |  `c'a`   |   `c'a`    |    Change text from current line to line of `a`     |
+| Normal |  `y'a`   |   `y'a`    |     Copy text from current line to line of `a`      |
+
+#### Increment
+
+|  Mode  |     Shortcut     | Equivalent |                     Usage                      |
+| :----: | :--------------: | :--------: | :--------------------------------------------: |
+| Normal | `<Shift>=` | `+` |  `<Ctr>a`  | Increase number in the current cursor position |
+| Normal | `<Shift>-` | `_` |  `<Ctr>x`  | Decrease number in the current cursor position |
+
 ####  Selection
 
 |  Mode  | Shortcut | Equivalent |                            Usage                             |
@@ -87,7 +107,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 |  Mode  | Shortcut | Equivalent |                            Usage                             |
 | :----: | :------: | :--------: | :----------------------------------------------------------: |
-| Normal | `"q5yy`  |   `q5yy`   |     Copy the content in the next 3 line to register `q`      |
+| Normal | `"q5yy`  |   `q5yy`   |     Copy the content in the next 3 lines to register `q`     |
 | Normal |  `"qp`   |   `"qp`    |           Paste the content from the register `q`            |
 | Normal |  `"Qyy`  |   `"Qyy`   | Add the content in the current line to the existing register `q` |
 
@@ -96,7 +116,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 |  Mode  |             Shortcut              |            Equivalent             |               Usage                |
 | :----: | :-------------------------------: | :-------------------------------: | :--------------------------------: |
 | Normal | `q<Number or Letter>0<Content>0j` | `q<Number or Letter>0<Content>0j` |        Start recoding Marco        |
-| Normal |                `q`                |                `q`                |         End recoding Macro         |
+| Normal |                `q`                |                `q`                |        Stop recoding Macro         |
 | Normal |       `@<Number or Letter>`       |       `@<Number or Letter>`       |      Play the recorded Macro       |
 | Normal |           `<Number>@@`            |           `<Number>@@`            | Play N times of the previous Macro |
 
