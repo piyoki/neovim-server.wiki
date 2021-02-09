@@ -6,7 +6,7 @@
   * [Selection](#selection)
   * [Register](#register)
   * [Macro](#macro)
-  * [Substitue Text](#substitute-text)
+  * [Substitue](#substitute)
   * [Comment](#comment-nerd-commenter-plugin)
   * [Indentation](#indentation)
   * [Utilities](#utilities)
@@ -73,14 +73,15 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 ####  Selection
 
-|  Mode  | Shortcut | Equivalent |                   Usage                    |
-| :----: | :------: | :--------: | :----------------------------------------: |
-| Visual |   `w`    |    `w`     |            Select the next word            |
-| Visual |   `b`    |    `b`     |          Select the previous word          |
-| Visual |   `iw`   |    `iw`    |            Select the next word            |
-| Visual |   `i"`   |    `i"`    | Select the string inside "", excluding  "" |
-| Visual |   `a"`   |    `a"`    | Select the string inside "", including  "" |
-| Normal |  `ggVG`  |   `ggVG`   |             Select all content             |
+|  Mode  | Shortcut | Equivalent |                            Usage                             |
+| :----: | :------: | :--------: | :----------------------------------------------------------: |
+| Visual |   `w`    |    `w`     |                     Select the next word                     |
+| Visual |   `b`    |    `b`     |                   Select the previous word                   |
+| Visual |   `iw`   |    `iw`    |                     Select the next word                     |
+| Visual |   `$`    |    `$`     | Select the all content from the current cursor position to the end of the current line |
+| Visual |   `i"`   |    `i"`    |          Select the string inside "", excluding  ""          |
+| Visual |   `a"`   |    `a"`    |          Select the string inside "", including  ""          |
+| Normal |  `ggVG`  |   `ggVG`   |                      Select all content                      |
 
 #### Register
 
@@ -99,7 +100,7 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal |       `@<Number or Letter>`       |       `@<Number or Letter>`       |      Play the recorded Macro       |
 | Normal |           `<Number>@@`            |           `<Number>@@`            | Play N times of the previous Macro |
 
-#### Substitute Text
+#### Substitute
 
 |  Mode  |      Shortcut      |     Equivalent     |                            Usage                             |
 | :----: | :----------------: | :----------------: | :----------------------------------------------------------: |
