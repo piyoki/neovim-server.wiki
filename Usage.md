@@ -8,6 +8,10 @@
   * [Leader Key](#leader-key)
   * [Save, Quit, and Reload](#save-quit-and-reload)
   * [Navigation](#navigation)
+  * [Selection](#selection)
+  * [Register](#register)
+  * [Macro](#macro)
+  * [Substitute](#substitute)
   * [Search](#search)
   * [Comment](#comment)
   * [Indentation](#indentation)
@@ -98,11 +102,29 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 ### Navigation
 
 * `h`, `j`, `k`, and `l` represent the arrow keys `←`, `↓`, `↑`, and `→` in vim
-* Use`H` to move cursor to the previous word; `J` to move cursor 5 lines backward; `K` to move cursor 5 lines upward; `L` to move cursor to the next word
-* `<Ctr> + e` to move cursor to the end of the line; `<Ctr> + a` to move cursor to the beginning of the line
+* Use`H` to move the cursor to the previous word; `J` to move the cursor 5 lines backward; `K` to move cursor 5 lines upward; `L` to move the cursor to the next word
+* `<Ctr> + e` to move the cursor to the end of the line; `<Ctr> + a` to move the cursor to the beginning of the line
 * To learn more navigation shortcuts, please visit [HERE](https://github.com/yqlbu/neovim-server/wiki/cheat-sheet#navigation)
 
 ![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23navigation.gif)
+
+### Selection
+
+- `Visual` mode only
+
+- Use `vw` and `vb` to select the next and previous word
+- Use `v$` to select the all content from the current cursor position to the end of the current line
+- `i` refers to `in`. Use `vi"` to select the string wrapped by `""`, excluding `""`
+- `a` refers to `one`. Use `va"` to select the string wrapped by `""`, including `""`
+- Use `ggVG` to select all content in the current buffer
+
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%40basic_usage%23selection.gif)
+
+### Register
+
+### Macro
+
+### Substitute
 
 ### Search
 
