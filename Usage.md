@@ -8,6 +8,7 @@
   * [Leader Key](#leader-key)
   * [Save, Quit, and Reload](#save-quit-and-reload)
   * [Navigation](#navigation)
+  * [Mark](#mark)
   * [Selection](#selection)
   * [Register](#register)
   * [Macro](#macro)
@@ -108,6 +109,8 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 
 ![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23navigation.gif)
 
+### Mark
+
 ### Selection
 
 - `Visual` mode only
@@ -122,7 +125,25 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 
 ### Register
 
+- Turn on `relative number` by typing `:set relativenumber`
+
+- Use `"<letter><linenumber>yy`, e.g `"q13yy` to copy the next 13 lines to register `q`
+- Use `"<letter>p`, e.g `"qp` to paste the content from register `q`
+- Use `Qyy`to add the content in the current line to the existing register `q`
+- To learn more about how to use Register in Vim, please visit [HERE](https://www.tutorialspoint.com/vim/vim_registers.htm)
+
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23register.gif)
+
 ### Macro
+
+- Use `q<Number or Letter>0<Content>0j` to start recording Macro
+- Use `q` to stop recording the Macro
+- Use `@<Number or Letter>` to play the recorded Macro once
+- Use `<Number>@@` to play the previous Macro N times
+
+- To learn more about how to use Macro in Vim, please visit [HERE](https://www.tutorialspoint.com/vim/vim_macros.htm)
+
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23macro.gif)
 
 ### Substitute
 
