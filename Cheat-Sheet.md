@@ -85,10 +85,10 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 #### Increment
 
-|  Mode  |     Shortcut     | Equivalent |                     Usage                      |
-| :----: | :--------------: | :--------: | :--------------------------------------------: |
-| Normal | `<Shift>=` | `+` |  `<Ctr>a`  | Increase number in the current cursor position |
-| Normal | `<Shift>-` | `_` |  `<Ctr>x`  | Decrease number in the current cursor position |
+|  Mode  |  Shortcut  | Equivalent |  Usage   |
+| :----: | :--------: | :--------: | :------: |
+| Normal | `<Shift>=` |    `+`     | `<Ctr>a` |
+| Normal | `<Shift>-` |    `_`     | `<Ctr>x` |
 
 ####  Selection
 
@@ -226,7 +226,6 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal |    `<LEADER>u`    |       `:UndotreeToggle`       |        UndoTree         |
 | Normal |    `<LEADER>T`    |       `:FloatermToggle`       |        Floaterm         |
 | Normal |    `<LEADER>m`    |               -               |         Minimap         |
-| Normal |    `<LEADER>p`    |               -               |     Prettier Format     |
 | Normal |    `<LEADER>G`    |      `:Floaterm lazygit`      |    Lazygit (Window)     |
 | Normal |  `<LEADER><Up>`   |         `:res+5<CR>`          |          Res+5          |
 | Normal | `<LEADER><Down>`  |         `:res-5<CR>`          |          Res-5          |
