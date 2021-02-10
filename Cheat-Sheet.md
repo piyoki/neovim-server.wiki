@@ -82,6 +82,10 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal | `<C-c>`  |   `"+y`    | Copy content in the selected line/block of lines to the system clipboard |
 | Normal | `<C-v>`  |   `"+p`    |   Paste content from the system clipboard to vim register    |
 
+Alternatives: 
+
+- Use mouse to select text and then right click `copy` to copy the text to the system clipboard on the host machine
+
 #### Mark
 
 |  Mode  | Shortcut | Equivalent |                        Usage                        |
