@@ -74,6 +74,14 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Insert | `<C-e>`  |    `$`     |    Move cursor to the end of the current line    |
 | Insert | `<C-a>`  |    `0`     | Move cursor to the beginning of the current line |
 
+#### Copy & Paste
+
+|  Mode  | Shortcut | Equivalent |                            Usage                             |
+| :----: | :------: | :--------: | :----------------------------------------------------------: |
+| Normal | `<C-c>`  |   `"+yy`   |   Copy content in the current line to the system clipboard   |
+| Normal | `<C-c>`  |   `"+y`    | Copy content in the selected line/block of lines to the system clipboard |
+| Normal | `<C-v>`  |   `"+p`    |   Paste content from the system clipboard to vim register    |
+
 #### Mark
 
 |  Mode  | Shortcut | Equivalent |                        Usage                        |
