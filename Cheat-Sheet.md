@@ -32,6 +32,7 @@
   * [Tabular](#tabular)
   * [Coc](#coc)
   * [Lazygit](#lazygit)
+  * [AsyncRun](#asyncrun)
 
 ## Basic Key Mappings
 
@@ -206,31 +207,30 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 ### Single Mappings
 
-|  Mode  |     Shortcut      |          Equivalent           |          Usage          |
-| :----: | :---------------: | :---------------------------: | :---------------------: |
-| Normal |    `<LEADER>/`    |  `<Plug>NERDCommenterToggle`  |     Toggle Comment      |
-| Normal |    `<LEADER>e`    |    `:CocCommand explorer`     |        Explorer         |
-| Normal |    `<LEADER>f`    |        `:Leaderf File`        |      Search Files       |
-| Normal |    `<LEADER>r`    |        `:RnvimrToggle`        |         Ranger          |
-| Normal |    `<LEADER>n`    |       `:NERDTreeToggle`       |        NERDTree         |
-| Normal |    `<LEADER>S`    |          `:Startify`          |      Start Screen       |
-| Normal |    `<LEADER>p`    | `<Plug>(coc-format-selected)` |     Prettier Format     |
-| Normal |    `<LEADER>h`    |           `<C-w>h`            |    Focus Left Window    |
-| Normal |    `<LEADER>k`    |           `<C-w>k`            |    Focus Top Window     |
-| Normal |    `<LEADER>j`    |           `<C-w>j`            |   Focus Bottom Window   |
-| Normal |    `<LEADER>l`    |           `<C-w>l`            |   Focus Right Window    |
-| Normal |    `<LEADER>-`    |          `:-tabnext`          |      Previous Tab       |
-| Normal |    `<LEADER>=`    |          `:tabnext`           |        Next Tab         |
-| Normal |  `<LEADER><CR>`   |         `:nohlsearch`         | Toggle Highlight Search |
-| Normal |    `<LEADER>b`    |               -               |      LeaderfBuffer      |
-| Normal |    `<LEADER>u`    |       `:UndotreeToggle`       |        UndoTree         |
-| Normal |    `<LEADER>T`    |       `:FloatermToggle`       |        Floaterm         |
-| Normal |    `<LEADER>m`    |               -               |         Minimap         |
-| Normal |    `<LEADER>G`    |      `:Floaterm lazygit`      |    Lazygit (Window)     |
-| Normal |  `<LEADER><Up>`   |         `:res+5<CR>`          |          Res+5          |
-| Normal | `<LEADER><Down>`  |         `:res-5<CR>`          |          Res-5          |
-| Normal | `<LEADER><Left>`  |       `:vertical res-5`       |    Vertical Resize-5    |
-| Normal | `<LEADER><Right>` |       `:vertical res+5`       |    Vertical Resize+5    |
+|  Mode  |     Shortcut      |         Equivalent          |          Usage          |
+| :----: | :---------------: | :-------------------------: | :---------------------: |
+| Normal |    `<LEADER>/`    | `<Plug>NERDCommenterToggle` |     Toggle Comment      |
+| Normal |    `<LEADER>e`    |   `:CocCommand explorer`    |        Explorer         |
+| Normal |    `<LEADER>f`    |       `:Leaderf File`       |      Search Files       |
+| Normal |    `<LEADER>r`    |       `:RnvimrToggle`       |         Ranger          |
+| Normal |    `<LEADER>n`    |      `:NERDTreeToggle`      |        NERDTree         |
+| Normal |    `<LEADER>S`    |         `:Startify`         |      Start Screen       |
+| Normal |    `<LEADER>h`    |          `<C-w>h`           |    Focus Left Window    |
+| Normal |    `<LEADER>k`    |          `<C-w>k`           |    Focus Top Window     |
+| Normal |    `<LEADER>j`    |          `<C-w>j`           |   Focus Bottom Window   |
+| Normal |    `<LEADER>l`    |          `<C-w>l`           |   Focus Right Window    |
+| Normal |    `<LEADER>-`    |         `:-tabnext`         |      Previous Tab       |
+| Normal |    `<LEADER>=`    |         `:tabnext`          |        Next Tab         |
+| Normal |  `<LEADER><CR>`   |        `:nohlsearch`        | Toggle Highlight Search |
+| Normal |    `<LEADER>b`    |              -              |      LeaderfBuffer      |
+| Normal |    `<LEADER>u`    |      `:UndotreeToggle`      |        UndoTree         |
+| Normal |    `<LEADER>T`    |      `:FloatermToggle`      |        Floaterm         |
+| Normal |    `<LEADER>m`    |              -              |         Minimap         |
+| Normal |    `<LEADER>G`    |     `:Floaterm lazygit`     |    Lazygit (Window)     |
+| Normal |  `<LEADER><Up>`   |        `:res+5<CR>`         |          Res+5          |
+| Normal | `<LEADER><Down>`  |        `:res-5<CR>`         |          Res-5          |
+| Normal | `<LEADER><Left>`  |      `:vertical res-5`      |    Vertical Resize-5    |
+| Normal | `<LEADER><Right>` |      `:vertical res+5`      |    Vertical Resize+5    |
 
 ### Combination Mappings
 
@@ -245,16 +245,14 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal |   `=`    | `:vertical res+5` | Increase current window width by 5 |
 | Normal |   `-`    | `:vertical res-5` | Decrease current window width by 5 |
 
-#### Telescope
+#### AsyncRun
 
-`t` is for Telescope Search
+`a` is for AsyncRun
 
-|  Mode  | Shortcut |        Equivalent        |     Usage      |
-| :----: | :------: | :----------------------: | :------------: |
-| Normal |   `f`    | `:Telescope search_file` |  Search Files  |
-| Normal |   `h`    |  `:Telescope help_tags`  |   Help Tags    |
-| Normal |   `s`    |  `:Telescope live_grep`  |  Search Lines  |
-| Normal |   `b`    |   `:Telescope buffers`   | Search Buffers |
+|  Mode  | Shortcut |        Equivalent         |                            Usage                             |
+| :----: | :------: | :-----------------------: | :----------------------------------------------------------: |
+| Normal |   `c`    |         `:cclose`         |                  Close the QuickFix window                   |
+| Normal |   `p`    | `:AsyncRun -raw python %` | Run current python script and populate the result in the QuickFix window |
 
 #### Terminal
 
@@ -490,4 +488,16 @@ Docs: https://github.com/jesseduffield/lazygit
 | :----: | :---------: | :----------------------------: |
 | Normal | `<LEADER>G` | Open lazygit in a float window |
 | Normal |   `<C-g>`   |   Open lazygit in a new tab    |
+
+### AsyncRun
+
+> A plugin that enables you to run shell commands in background and read output in the quickfix window in realtime
+
+Docs: https://github.com/skywind3000/asyncrun.vim
+
+|  Mode  |   Shortcut   |                            Usage                             |
+| :----: | :----------: | :----------------------------------------------------------: |
+| Normal |   `<C-p>`    | Run the current python script and populate the result in the  `QuickFix` window |
+| Normal | `<LEADER>ap` | Run the current python script and populate the result in the  `QuickFix` window |
+| Normal | `<LEADER>ac` |                 Close the `QuickFix` window                  |
 
