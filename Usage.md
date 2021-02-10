@@ -11,6 +11,7 @@
   * [Mark](#mark)
   * [Selection](#selection)
   * [Register](#register)
+  * [Copy & Paste](copy-and-paste)
   * [Macro](#macro)
   * [Substitute](#substitute)
   * [Search](#search)
@@ -27,12 +28,12 @@
   * [Float Term](#float-term)
   * [Minimap](#minimap)
   * [LeaderF](#leaderf)
-  * [Telescope](#telescope)
   * [Undo Tree](#undo-tree)
   * [Tabular](#tabular)
   * [Vim Surround](#vim-surround)
   * [Coc](#coc)
   * [Lazygit](#lazygit)
+  * [AsyncRun](#asyncrun)
 * [Markdown Support](#markdown-support)
   * [Custom Snippets](#custom-snippets)
 
@@ -142,6 +143,8 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 
 ![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23register.gif)
 
+### Copy and Paste
+
 ### Macro
 
 - Use `q<Number or Letter>0<Content>0j` to start recording Macro
@@ -240,6 +243,8 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 ### Coc
 
 ### Lazygit
+
+### AsyncRun
 
 ## Markdown Support
 
