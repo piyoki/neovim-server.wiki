@@ -8,6 +8,7 @@
   * [Leader Key](#leader-key)
   * [Save, Quit, and Reload](#save-quit-and-reload)
   * [Navigation](#navigation)
+  * [Insert](#insert)
   * [Mark](#mark)
   * [Selection](#selection)
   * [Register](#register)
@@ -110,6 +111,8 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 
 ![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23navigation.gif)
 
+### Insert
+
 ### Mark
 
 - Use `m<Letter>`, e.g `ma` to mark/unmark the current cursor position as `a`
@@ -158,9 +161,9 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 
 ### Substitute
 
-- `Visual` mode only
-
-- Use `:s/{old}/{new}/g` to substitute target text to the new text in the current selected/block of lines
+- Work in `visual mode`and `insert mode`
+- Use `\s` to enter the `command mode` to input the target text
+- Use `\s{old}/{new} ` + `<Enter>` or `:s/{old}/{new}/g` + `Enter` to substitute target text to the new text in the current selected/block of lines
 
 ![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23substitute.gif)
 
