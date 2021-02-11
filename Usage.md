@@ -163,7 +163,7 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 
 - Work in `visual mode`and `insert mode`
 - Use `\s` to enter the `command mode` to input the target text
-- Use `\s{old}/{new}` + `<Enter>` or `:s/{old}/{new}/g` + `Enter` to substitute target text to the new text in the current selected/block of lines
+- Use `\s{old}/{new}` + `<Enter>` or `:s/{old}/{new}/g` + `<Enter>` to substitute target text to the new text in the current selected/block of lines
 
 ![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23substitute.gif)
 
