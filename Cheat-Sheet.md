@@ -4,6 +4,7 @@
   * [Save, Quit, and Reload](#save-quit-and-reload)
   * [Insert](#insert)
   * [Navigation](#navigation)
+  * [Terminal](#terminal)
   * [Mark](#mark)
   * [Increment](#increment)
   * [Selection](#selection)
@@ -91,6 +92,16 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Visual | `<C-a>`  |    `0`     | Move cursor to the beginning of the current line |
 | Insert | `<C-e>`  |  `<C-o>$`  |    Move cursor to the end of the current line    |
 | Insert | `<C-a>`  |  `<C-o>0`  | Move cursor to the beginning of the current line |
+
+#### Terminal
+
+|   Mode   |   Shortcut   |         Equivalent          |               Usage               |
+| :------: | :----------: | :-------------------------: | :-------------------------------: |
+|  Normal  |   `:term`    |           `:term`           | Open a terminal in current buffer |
+|  Normal  |   `<C-x>`    |      `:FloatermToggle`      | Toggle a floating terminal window |
+| Terminal |   `<C-x>`    | `<C-\><C-n>:FloatermToggle` | Hide the floating terminal window |
+| Terminal | `<C-\><C-n>` |        `<C-\><C-n>`         | Set the terminal to `normal mode` |
+| Terminal |     `i`      |             `i`             | Set the terminal to `insert mode` |
 
 #### Copy & Paste
 
@@ -439,9 +450,9 @@ Docs: [https://github.com/voldikss/vim-floaterm](https://github.com/voldikss/vim
 |   Mode   |         Shortcut         |                    Usage                    |
 | :------: | :----------------------: | :-----------------------------------------: |
 |  Normal  |       `<LEADER>T`        |     Invoke the floating terminal window     |
-|  Normal  |         `<Ctl>x`         |     Invoke the floating terminal window     |
+|  Normal  |         `<C-x>`          |     Invoke the floating terminal window     |
 | Terminal |           `X`            |      Hide the floating terminal window      |
-| Terminal |         `<Ctl>x`         |      Hide the floating terminal window      |
+| Terminal |         `<C-x>`          |      Hide the floating terminal window      |
 |  Normal  | `:FloatermNew <Program>` | Open a program in the float terminal window |
 
 ### Minimap
