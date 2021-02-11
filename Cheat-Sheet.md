@@ -152,9 +152,10 @@ Alternatives:
 
 #### Substitute
 
-|  Mode  |      Shortcut      |     Equivalent     |                            Usage                             |
-| :----: | :----------------: | :----------------: | :----------------------------------------------------------: |
-| Visual | `:s/{old}/{new}/g` | `:s/{old}/{new}/g` | Substitute target text to the new text in the current selected line/block of lines |
+|  Mode  |     Shortcut     |     Equivalent      |                            Usage                             |
+| :----: | :--------------: | :-----------------: | :----------------------------------------------------------: |
+| Visual | ``\s{old}/{new}` | `:s/{old}/{new}/g`  | Substitute target text to the new text in the current selected line/block of lines |
+| Normal | `\s{old}/{new}`  | `:%s/{old}/{new}/g` |     Search the target text and substitute with new text      |
 
 #### Comment (NERD Commenter Plugin)
 
