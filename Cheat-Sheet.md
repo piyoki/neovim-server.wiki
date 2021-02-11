@@ -2,6 +2,7 @@
 
 * [Basic Key Mappings](#basic-key-mappings)
   * [Save, Quit, and Reload](#save-quit-and-reload)
+  * [Insert](#insert)
   * [Navigation](#navigation)
   * [Mark](#mark)
   * [Increment](#increment)
@@ -55,6 +56,23 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal |   `R`    | `:source $MYVIMRC` |    Reload neovim config     |
 | Insert |   `jj`   |     `<Esc>:w`      |  Quit insert mode and save  |
 
+#### Insert
+
+|  Mode  | Shortcut | Equivalent |                            Usage                             |
+| :----: | :------: | :--------: | :----------------------------------------------------------: |
+| Insert |   `jj`   | `<Esc>:w`  |                 Quit `insert mode` and save                  |
+| Insert |   `vv`   | `<Esc>bv`  | Quit `insert mode` and enter `visual mode` in the current cursor position |
+| Normal |   `i`    |    `i`     |      Enter `insert mode` in the current cursor position      |
+| Normal |   `a`    |    `a`     | Move cursor forward by one character and then enter `insert mode` |
+| Normal |   `A`    |    `A`     |      Enter `insert mode` at the end of the current line      |
+| Normal |   `o`    |    `o`     | Open a new line below the current line and enter `insert mode` |
+| Normal |   `O`    |    `O`     | Open a new line above the current line and enter `insert mode` |
+| Insert | `<C-o>`  |  `<Esc>o`  |           Insert a new line below the current line           |
+| Insert | `<C-h>`  |  `<C-h>`   |   Delete previous character in the current cursor position   |
+| Insert | `<C-w>`  |  `<C-w>`   |     Delete previous word in the current cursor position      |
+| Insert | `<C-e>`  |  `<C-o>$`  |          Move cursor to the end of the current line          |
+| Insert | `<C-a>`  |  `<C-o>0`  |       Move cursor to the beginning of the current line       |
+
 #### Navigation
 
 |  Mode  | Shortcut | Equivalent |                      Usage                       |
@@ -71,8 +89,8 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal | `<C-a>`  |    `0`     | Move cursor to the beginning of the current line |
 | Visual | `<C-e>`  |    `$`     |    Move cursor to the end of the current line    |
 | Visual | `<C-a>`  |    `0`     | Move cursor to the beginning of the current line |
-| Insert | `<C-e>`  |    `$`     |    Move cursor to the end of the current line    |
-| Insert | `<C-a>`  |    `0`     | Move cursor to the beginning of the current line |
+| Insert | `<C-e>`  |  `<C-o>$`  |    Move cursor to the end of the current line    |
+| Insert | `<C-a>`  |  `<C-o>0`  | Move cursor to the beginning of the current line |
 
 #### Copy & Paste
 
