@@ -8,6 +8,7 @@
   * [Leader Key](#leader-key)
   * [Save, Quit, and Reload](#save-quit-and-reload)
   * [Navigation](#navigation)
+  * [Terminal](#terminal)
   * [Insert](#insert)
   * [Mark](#mark)
   * [Selection](#selection)
@@ -111,7 +112,13 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 
 ![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23navigation.gif)
 
+### Terminal
+
+Coming soon
+
 ### Insert
+
+Coming soon
 
 ### Mark
 
@@ -221,7 +228,11 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 
 ## File Manager
 
+Coming soon
+
 ## Extensions Usage
+
+Coming soon
 
 ### NERD Tree
 
@@ -251,4 +262,8 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 
 ## Markdown Support
 
+Coming soon
+
 ### Custom Snippets
+
+Coming soon
