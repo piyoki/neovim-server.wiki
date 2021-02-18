@@ -21,6 +21,7 @@
   * [Combination Mappings](#combination-mappings)
 * [Markdown Snippets](#markdown-snippets)
   * [Custom Snippets](#custom-snippets)
+* [Programming Essentials](#programming-essentials)
 * [Plugins Key Mappings](#plugins-key-mappings)
   * [Vim Surround](#vim-surround)
   * [Rnvimr](#rnvimr-ranger)
@@ -95,13 +96,13 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 #### Terminal
 
-|   Mode   |   Shortcut   |         Equivalent          |               Usage               |
-| :------: | :----------: | :-------------------------: | :-------------------------------: |
-|  Normal  |   `:term`    |           `:term`           | Open a terminal in current buffer |
-|  Normal  |   `<C-x>`    |      `:FloatermToggle`      | Toggle a floating terminal window |
-| Terminal |   `<C-x>`    | `<C-\><C-n>:FloatermToggle` | Hide the floating terminal window |
-| Terminal | `<C-\><C-n>` |        `<C-\><C-n>`         | Set the terminal to `normal mode` |
-| Terminal |     `i`      |             `i`             | Set the terminal to `insert mode` |
+|   Mode   | Shortcut |         Equivalent          |               Usage               |
+| :------: | :------: | :-------------------------: | :-------------------------------: |
+|  Normal  | `:term`  |           `:term`           | Open a terminal in current buffer |
+|  Normal  | `<C-x>`  |      `:FloatermToggle`      | Toggle a floating terminal window |
+| Terminal | `<C-x>`  | `<C-\><C-n>:FloatermToggle` | Hide the floating terminal window |
+| Terminal |   `Q`    |        `<C-\><C-n>`         | Set the terminal to `normal mode` |
+| Terminal |   `i`    |             `i`             | Set the terminal to `insert mode` |
 
 #### Copy & Paste
 
@@ -384,6 +385,10 @@ Alternatives:
 | Insert |   `,3`   |        ### H3        |
 | Insert |   `,4`   |       #### H4        |
 | Insert |   `,l`   |       --------       |
+
+## Programming Essentials
+
+Coming soon
 
 ## Plugins Key Mappings
 
