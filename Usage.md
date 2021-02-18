@@ -1,550 +1,276 @@
 ## Table of Contents
 
-* [Basic Key Mappings](#basic-key-mappings)
+* [Instantiation](#instantiation)
+  * [Launch](#launch)
+  * [Flags and Parameters](#flags-and-parameters)
+  * [Volume Mount](#volume-mount)
+* [Basic Usage](#basic-usage)
+  * [Leader Key](#leader-key)
   * [Save, Quit, and Reload](#save-quit-and-reload)
-  * [Insert](#insert)
   * [Navigation](#navigation)
   * [Terminal](#terminal)
+  * [Insert](#insert)
   * [Mark](#mark)
-  * [Increment](#increment)
   * [Selection](#selection)
   * [Register](#register)
+  * [Copy & Paste](copy-and-paste)
   * [Macro](#macro)
-  * [Substitue](#substitute)
-  * [Comment](#comment-nerd-commenter-plugin)
+  * [Substitute](#substitute)
+  * [Search](#search)
+  * [Comment](#comment)
   * [Indentation](#indentation)
-  * [Utilities](#utilities)
-  * [Windows, Split, Buffer and Tab](#windows-split-buffer-and-tab)
-  * [Searching](#searching-leaderf-plugin)
-* [Leader Key Mappings](#leader-key-mappings)
-  * [Single Mappings](#single-mappings)
-  * [Combination Mappings](#combination-mappings)
-* [Markdown Snippets](#markdown-snippets)
-  * [Custom Snippets](#custom-snippets)
+  * [Window Management](#window-management)
+  * [Tab Management](#tab-management)
+  * [Buffer Management](#buffer-management)
+* [File Manager](#file-manager)
 * [Programming Essentials](#programming-essentials)
-* [Plugins Key Mappings](#plugins-key-mappings)
-  * [Vim Surround](#vim-surround)
-  * [Rnvimr](#rnvimr-ranger)
-  * [NERD Commenter](#nerd-commenter)
+* [Extensions Usage](#extensions-usage)
+  * [NERD Tree](#nerd-tree)
+  * [Rnvimr](#rnvimr)
   * [Which Key](#which-key)
   * [Float Term](#float-term)
-  * [Minimap](minimap)
+  * [Minimap](#minimap)
   * [LeaderF](#leaderf)
   * [Undo Tree](#undo-tree)
-  * [NERDTree](#nerdtree)
   * [Tabular](#tabular)
+  * [Vim Surround](#vim-surround)
   * [Coc](#coc)
   * [Lazygit](#lazygit)
   * [AsyncRun](#asyncrun)
+* [Markdown Support](#markdown-support)
+  * [Custom Snippets](#custom-snippets)
 
-## Basic Key Mappings
+## Instantiation
+
+### Launch
+
+To spin up the container, simply type the following commands:
+
+```bash
+docker run -d \
+  --name nvim-server \
+  --restart unless-stopped \
+  -p 6080:3000 \
+  -p 8090:8090 \
+  -v ~/workspace:/workspace \
+  -v /appdata/nvim-server:/config \
+  -e TZ=Asia/Shanghai \
+  -e USER=<USER> \
+  -e SECRET=<PASSWORD> \
+  hikariai/nvim-server:latest
+```
 
 Notes:
 
-* The pre-built image contains a set of key mappings. You may find the configuration in [./nvim/keys/mappings.vim](https://github.com/yqlbu/neovim-server/blob/master/nvim/keys/mappings.vim)
-* The pre-built image also comes with a set of `<LEADER>` key bindings with `which-key` plugin. You may find the configuration in [./nvim/keys/which-key.vim](https://github.com/yqlbu/neovim-server/blob/master/nvim/keys/which-key.vim)
-* Feel free to modify the key-mapping configuration files inside the container to adjust your needs. They can be found in `./config/nvim/keys` 
+- Wait for a couple of seconds until the container finishes its bootstrap process, then visit `http://localhost:6080/wetty`
+- You may check the log by running `docker logs nvim-server`
+- After logging in with `username` and `password` in the web console, type `vim` to finish the initial setup
+- For the first launch, NeoVim will install the coc-extensions defined in [coc.settings](https://github.com/yqlbu/neovim-server/blob/master/nvim/coc-settings.json). You may also download additional coc-extensions followed by the [instructions](https://github.com/neoclide/coc.nvim/wiki/Using-coc-extensions)
 
-### Default Key Mappings
+### Flags and Parameters
 
-Note: The `<LEADER>`key is defined  as `<SPACE>` by default
+|            Parameters             |                            Usage                             |
+| :-------------------------------: | :----------------------------------------------------------: |
+|       `--name nvim-server`        |              Specify the name for the container              |
+|          `-p 6080:3000`           |            Map the port for accessing the Web UI             |
+|          `-p 8090:8090`           |     Map the port for the Instant Markdown Preview Server     |
+|    `-v ~/workspace:/workspace`    |                  Map the working directory                   |
+| `-v /appdata/nvim-server:/config` |     Contain all relevant configuration config directory      |
+|           `-e TZ=<TZ>`            |        Specify a timezone to use e.g. `Asia/Shanghai`        |
+|         `-e USER=<USER>`          | Specify the username for user login, default is set to `guest` |
+|       `-e SECRET=<SECRET>`        | Specify the password for user login, default is set to `password` |
 
-#### Save, Quit, and Reload
+### Volume Mount
 
-|  Mode  | Shortcut |     Equivalent     |            Usage            |
-| :----: | :------: | :----------------: | :-------------------------: |
-| Normal |   `S`    |        `:w`        | Write (Save) current buffer |
-| Normal |   `Q`    |        `:q`        |   Quit the current buffer   |
-| Normal |   `R`    | `:source $MYVIMRC` |    Reload neovim config     |
-| Insert |   `jj`   |     `<Esc>:w`      |  Quit insert mode and save  |
+You may bind directories inside the container to directories on the host machine so that data can be preserved not limited to the life cycle of the container. By default, `/config` and `/workspace` are recommended to be bound. To learn more about Docker Volume, you may check out the official sites [HERE](https://docs.docker.com/storage/volumes/)
 
-#### Insert
+To mount directory other than `/config` and `/workspace`, simply pass additional `-v` flag to spin up the container instance
 
-|  Mode  | Shortcut | Equivalent |                            Usage                             |
-| :----: | :------: | :--------: | :----------------------------------------------------------: |
-| Insert |   `jj`   | `<Esc>:w`  |                 Quit `insert mode` and save                  |
-| Insert |   `vv`   | `<Esc>bv`  | Quit `insert mode` and enter `visual mode` in the current cursor position |
-| Normal |   `i`    |    `i`     |      Enter `insert mode` in the current cursor position      |
-| Normal |   `a`    |    `a`     | Move cursor forward by one character and then enter `insert mode` |
-| Normal |   `A`    |    `A`     |      Enter `insert mode` at the end of the current line      |
-| Normal |   `o`    |    `o`     | Open a new line below the current line and enter `insert mode` |
-| Normal |   `O`    |    `O`     | Open a new line above the current line and enter `insert mode` |
-| Insert | `<C-o>`  |  `<Esc>o`  |           Insert a new line below the current line           |
-| Insert | `<C-h>`  |  `<C-h>`   |   Delete previous character in the current cursor position   |
-| Insert | `<C-w>`  |  `<C-w>`   |     Delete previous word in the current cursor position      |
-| Insert | `<C-e>`  |  `<C-o>$`  |          Move cursor to the end of the current line          |
-| Insert | `<C-a>`  |  `<C-o>0`  |       Move cursor to the beginning of the current line       |
+## Basic Usage
 
-#### Navigation
+Notes:
 
-|  Mode  | Shortcut | Equivalent |                      Usage                       |
-| :----: | :------: | :--------: | :----------------------------------------------: |
-| Normal |   `J`    |    `5j`    |           Move cursor 5 lines downward           |
-| Normal |   `K`    |    `5k`    |            Move cursor 5 lines upward            |
-| Normal |   `L`    |    `w`     |           Move cursor to the next word           |
-| Normal |   `H`    |    `b`     |         Move cursor to the previous word         |
-| Normal |   `=`    |    `n`     |                   Next result                    |
-| Normal |   `-`    |    `N`     |                 Previous result                  |
-| Normal |   `G`    |    `G`     |      Move cursor the last line of the file       |
-| Normal |   `gg`   |    `gg`    |    Move cursor to the first line of the file     |
-| Normal | `<C-e>`  |    `$`     |    Move cursor to the end of the current line    |
-| Normal | `<C-a>`  |    `0`     | Move cursor to the beginning of the current line |
-| Visual | `<C-e>`  |    `$`     |    Move cursor to the end of the current line    |
-| Visual | `<C-a>`  |    `0`     | Move cursor to the beginning of the current line |
-| Insert | `<C-e>`  |  `<C-o>$`  |    Move cursor to the end of the current line    |
-| Insert | `<C-a>`  |  `<C-o>0`  | Move cursor to the beginning of the current line |
+* The NeoVim Server container ships with a set of key bindings or shortcuts to accelerate working efficiency. To review all shortcuts, please check out the [Cheat Sheet Page](https://github.com/yqlbu/neovim-server/wiki/cheat-sheet)
+* If you wish to add/remove the default key bindings to adjust your need, please check out the [Customize Key Bindings Page](https://github.com/yqlbu/neovim-server/wiki/Customization#customize-key-bindings)
 
-#### Terminal
+### Leader Key
 
-|   Mode   | Shortcut |         Equivalent          |               Usage               |
-| :------: | :------: | :-------------------------: | :-------------------------------: |
-|  Normal  | `:term`  |           `:term`           | Open a terminal in current buffer |
-|  Normal  | `<C-x>`  |      `:FloatermToggle`      | Toggle a floating terminal window |
-| Terminal | `<C-x>`  | `<C-\><C-n>:FloatermToggle` | Hide the floating terminal window |
-| Terminal |   `Q`    |        `<C-\><C-n>`         | Set the terminal to `normal mode` |
-| Terminal |   `i`    |             `i`             | Set the terminal to `insert mode` |
+The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referred to `<LEADER>`key below
 
-#### Copy & Paste
+### Save, Quit, and Reload
 
-|  Mode  | Shortcut | Equivalent |                            Usage                             |
-| :----: | :------: | :--------: | :----------------------------------------------------------: |
-| Normal | `<C-c>`  |   `"+yy`   |   Copy content in the current line to the system clipboard   |
-| Normal | `<C-c>`  |   `"+y`    | Copy content in the selected line/block of lines to the system clipboard |
-| Normal | `<C-v>`  |   `"+p`    |   Paste content from the system clipboard to vim register    |
+* By default, `S`, `Q`, and `R` are the shortcuts for Save, Quit, and Reload
+* In `Insert` mode, type `jj` will go back to `Normal` mode and save the previous edit history
 
-Alternatives: 
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23save_quit_reload.gif)
 
-- Use mouse to select text and then right click `copy` to copy the text to the system clipboard on the host machine
+### Navigation
 
-#### Mark
+* `h`, `j`, `k`, and `l` represent the arrow keys `←`, `↓`, `↑`, and `→` in vim
+* Use`H` to move the cursor to the previous word; `J` to move the cursor 5 lines backward; `K` to move cursor 5 lines upward; `L` to move the cursor to the next word
+* `<Ctr> + e` to move the cursor to the end of the line; `<Ctr> + a` to move the cursor to the beginning of the line
+* To learn more navigation shortcuts, please visit [HERE](https://github.com/yqlbu/neovim-server/wiki/cheat-sheet#navigation)
 
-|  Mode  | Shortcut | Equivalent |                        Usage                        |
-| :----: | :------: | :--------: | :-------------------------------------------------: |
-| Normal |   `ma`   |    `ma`    |   Mark/Unmark the current cursor position as `a`    |
-| Normal |   `'a`   |    `'a`    | Jump to the beginning of the line with position `a` |
-| Normal |  `d'a`   |   `d'a`    |    Delete from current line to line of mark `a`     |
-| Normal |  `c'a`   |   `c'a`    |    Change text from current line to line of `a`     |
-| Normal |  `y'a`   |   `y'a`    |     Copy text from current line to line of `a`      |
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23navigation.gif)
 
-#### Increment
+### Terminal
 
-|  Mode  |  Shortcut  | Equivalent |  Usage   |
-| :----: | :--------: | :--------: | :------: |
-| Normal | `<Shift>=` |    `+`     | `<Ctr>a` |
-| Normal | `<Shift>-` |    `_`     | `<Ctr>x` |
+Coming soon
 
-####  Selection
+### Insert
 
-|  Mode  | Shortcut | Equivalent |                            Usage                             |
-| :----: | :------: | :--------: | :----------------------------------------------------------: |
-| Visual |   `w`    |    `w`     |                     Select the next word                     |
-| Visual |   `b`    |    `b`     |                   Select the previous word                   |
-| Visual |   `iw`   |    `iw`    |                     Select the next word                     |
-| Visual |   `$`    |    `$`     | Select the all content from the current cursor position to the end of the current line |
-| Visual |   `i"`   |    `i"`    |          Select the string inside "", excluding  ""          |
-| Visual |   `a"`   |    `a"`    |          Select the string inside "", including  ""          |
-| Normal |  `ggVG`  |   `ggVG`   |                      Select all content                      |
+Coming soon
 
-#### Register
+### Mark
 
-|  Mode  | Shortcut | Equivalent |                            Usage                             |
-| :----: | :------: | :--------: | :----------------------------------------------------------: |
-| Normal | `"q5yy`  |   `q5yy`   |     Copy the content in the next 3 lines to register `q`     |
-| Normal |  `"qp`   |   `"qp`    |           Paste the content from the register `q`            |
-| Normal |  `"Qyy`  |   `"Qyy`   | Add the content in the current line to the existing register `q` |
+- Use `m<Letter>`, e.g `ma` to mark/unmark the current cursor position as `a`
+- Use `'<Letter>`, e.g `'a` to jump to the beginning of the line with position `a`
+- Use `d'<Letter>`, e.g `d'a` to delete from current line to line of mark `a`
+- Use `c'<Letter>`, e.g `c'a` to change text from current line to line of `a`
+- Use `y'<Letter>`, e.g `y'a` to copy text from current line to line of `a`
 
-#### Macro
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23mark.gif)
 
-|  Mode  |             Shortcut              |            Equivalent             |               Usage                |
-| :----: | :-------------------------------: | :-------------------------------: | :--------------------------------: |
-| Normal | `q<Number or Letter>0<Content>0j` | `q<Number or Letter>0<Content>0j` |        Start recoding Marco        |
-| Normal |                `q`                |                `q`                |        Stop recoding Macro         |
-| Normal |       `@<Number or Letter>`       |       `@<Number or Letter>`       |      Play the recorded Macro       |
-| Normal |           `<Number>@@`            |           `<Number>@@`            | Play N times of the previous Macro |
+### Selection
 
-#### Substitute
+- `Visual` mode only
 
-|  Mode  |     Shortcut     |     Equivalent      |                            Usage                             |
-| :----: | :--------------: | :-----------------: | :----------------------------------------------------------: |
-| Visual | ``\s{old}/{new}` | `:s/{old}/{new}/g`  | Substitute target text to the new text in the current selected line/block of lines |
-| Normal | `\s{old}/{new}`  | `:%s/{old}/{new}/g` |     Search the target text and substitute with new text      |
+- Use `vw` and `vb` to select the next and previous word
+- Use `v$` to select the all content from the current cursor position to the end of the current line
+- `i` refers to `in`. Use `vi"` to select the string wrapped by `""`, excluding `""`
+- `a` refers to `one`. Use `va"` to select the string wrapped by `""`, including `""`
+- Use `ggVG` to select all content in the current buffer
 
-#### Comment (NERD Commenter Plugin)
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%40basic_usage%23selection.gif)
 
-|  Mode  |  Shortcut   |           Equivalent            |                        Usage                         |
-| :----: | :---------: | :-----------------------------: | :--------------------------------------------------: |
-| Normal | `<LEADER>/` | `:call NERDComment(0,"toggle")` | Toggle comment on the current line or selected block |
-| Visual | `<LEADER>/` | `:call NERDComment(0,"toggle")` | Toggle comment on the current line or selected block |
+### Register
 
-#### Indentation
+- Turn on `relative number` by typing `:set relativenumber`
 
-|  Mode  | Shortcut  | Equivalent |      Usage       |
-| :----: | :-------: | :--------: | :--------------: |
-| Normal |   `>>`    |    `>>`    |   Indent once    |
-| Normal |   `<<`    |    `<<`    | Undo indent once |
-| Insert |  `<TAB>`  |  `<C-t>`   |   Indent once    |
-| Insert | `<S-TAB>` |  `<C-d>`   | Undo indent once |
-| Visual |  `<TAB>`  |   `>gv`    |   Indent once    |
-| Visual | `<S-TAB>` |   `<gv`    | Undo Indent once |
+- Use `"<letter><linenumber>yy`, e.g `"q13yy` to copy the next 13 lines to register `q`
+- Use `"<letter>p`, e.g `"qp` to paste the content from register `q`
+- Use `Qyy`to add the content in the current line to the existing register `q`
+- To learn more about how to use Register in Vim, please visit [HERE](https://www.tutorialspoint.com/vim/vim_registers.htm)
 
-#### Utilities
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23register.gif)
 
-|  Mode  |    Shortcut    |        Equivalent        |                    Usage                     |
-| :----: | :------------: | :----------------------: | :------------------------------------------: |
-| Normal |      `sc`      |    `:set spell!<CR>`     |                 Spell Check                  |
-| Normal |      `fg`      |       `:r !figlet`       |                    Figlet                    |
-| Normal |      `za`      |           `za`           |           Fold/Unfold a paragraph            |
-| Normal | `<LEADER><CR>` |      `:nohlsearch`       |           Toggle highlight search            |
-| Visual |      `tb`      | `:Tabularize /<pattern>` |  Format a block of text in certain pattern   |
-| Normal |  `<LEADER>m`   |            ``            |    Toggle the mini-map on the right side     |
-| Normal |  `<LEADER>r`   |   `:RnvimrToggle<CR>`    | Toggle Ranger file manager in a popup window |
-| Normal |  `<LEADER>T`   |    `:FloatermToggle`     |     Toggle a terminal in a popup window      |
-| Normal |  `<LEADER>S`   |       `:Startify`        |     Jump to the navigation starting page     |
-| Normal |  `<LEADER>e`   |  `:CocCommand explorer`  |           Toggle coc file manager            |
-| Normal |    `<C-n>`     |    `:NERDTreeToggle`     |         Toggle NerdTree file manager         |
-| Normal |  `<LEADER>n`   |    `:NERDTreeToggle`     |         Toggle NerdTree file manager         |
+### Copy and Paste
 
-#### Windows, Split, Buffer and Tab
+Coming soon
 
-|  Mode  |     Shortcut      |            Equivalent             |                         Usage                         |
-| :----: | :---------------: | :-------------------------------: | :---------------------------------------------------: |
-| Normal |       `sr`        | `:set splitright<CR>:vsplit<CR>`  |  Split window vertically and focus the right window   |
-| Normal |       `sl`        |  `:nosplitright<CR>:vsplit<CR>`   |   Split window vertically and focus the left window   |
-| Normal |       `su`        | `:set nosplitbelow<CR>:split<CR>` |  Split window horizontally and focus the top window   |
-| Normal |       `sb`        |  `:set splitbelow<CR>:split<CR>`  | Split window horizontally and focus the bottom window |
-| Normal |       `sh`        |          `<C-w>t<C-w>H`           |          Change split direction horizontally          |
-| Normal |       `sv`        |          `<C-w>t<c-w>K`           |           Change split direction vertically           |
-| Normal |    `<LEADER>h`    |             `<C-w>h`              |             Move focus to the left window             |
-| Normal |    `<LEADER>j`    |             `<C-w>j`              |            Move focus to the bottom window            |
-| Normal |    `<LEADER>k`    |             `<C-w>k`              |             Move focus to the top window              |
-| Normal |    `<LEADER>l`    |             `<C-w>l`              |            Move focus to the right window             |
-| Normal |  `<LEADER><up>`   |           `:res+5<CR>`            |        Increase the height of the window by 5         |
-| Normal | `<LEADER><down>`  |           `:res-5<CR>`            |        Decrease the height of the window by 5         |
-| Normal | `<LEADER><right>` |       `:vertical resize+5`        |         Increase the width of the window by 5         |
-| Normal | `<Leader><left>`  |       `:vertical resize-5`        |        Decrease the height of the window by 5         |
-| Normal |      `<TAB>`      |             `:bnext`              |                Move to the next buffer                |
-| Normal |     `<S-TAB>`     |           `:bprevious`            |              Move to the previous buffer              |
-| Normal |      `<C-i>`      |              `<C-i>`              |        Go to he next position in the jump list        |
-| Normal |      `<C-o>`      |              `<C-o>`              |     Go to the previous position in the jump list      |
-| Normal |    `<LEADER>=`    |            `:tabnext`             |                    Go the next tab                    |
-| Normal |    `<LEADER>-`    |            `:-tabnext`            |                Go to the previous tab                 |
-| Visual |    `<LEADER>p`    |   `<Plug>(coc-format-selected)`   |           Format the selected block of code           |
-| Normal |    `<LEADER>p`    |   `<Plug>(coc-format-selected)`   |           Format the selected block of code           |
+### Macro
 
-#### Searching (LeaderF Plugin)
+- Use `q<Number or Letter>0<Content>0j` to start recording Macro
+- Use `q` to stop recording the Macro
+- Use `@<Number or Letter>` to play the recorded Macro once
+- Use `<Number>@@` to play the previous Macro N times
 
-|  Mode  | Shortcut |                  Equivalent                   |             Usage             |
-| :----: | :------: | :-------------------------------------------: | :---------------------------: |
-| Normal |   `/`    |                      `/`                      | Search word in current buffer |
-| Normal |   `ff`   |              `:Leaderf file<CR>`              |         Search files          |
-| Normal |   `fs`   |  `:<C-u><C-r>=printf("Leaderf line %s", "")`  |    Search content in lines    |
-| Normal |   `fb`   | `:<C-u><C-r>=printf("Leaderf buffer %s", "")` |        Search buffers         |
+- To learn more about how to use Macro in Vim, please visit [HERE](https://www.tutorialspoint.com/vim/vim_macros.htm)
 
-## Leader Key Mappings
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23macro.gif)
 
- Notes:
+### Substitute
 
-* The `<LEADER>`key is defined  as `<SPACE>` by default
-* Use `Which-Key` bindings by default
-* You may modify the key-bindings to adjust your need. The configuration file can be found in `$HOME/.config/keys/which-key.vim` inside the container
+- Work in `visual mode`and `insert mode`
+- Use `\s` to enter the `command mode` to input the target text
+- Use `\s{old}/{new}` + `<Enter>` or `:s/{old}/{new}/g` + `<Enter>` to substitute target text to the new text in the current selected/block of lines
 
-### Single Mappings
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23substitute.gif)
 
-|  Mode  |     Shortcut      |         Equivalent          |          Usage          |
-| :----: | :---------------: | :-------------------------: | :---------------------: |
-| Normal |    `<LEADER>/`    | `<Plug>NERDCommenterToggle` |     Toggle Comment      |
-| Normal |    `<LEADER>e`    |   `:CocCommand explorer`    |        Explorer         |
-| Normal |    `<LEADER>f`    |       `:Leaderf File`       |      Search Files       |
-| Normal |    `<LEADER>r`    |       `:RnvimrToggle`       |         Ranger          |
-| Normal |    `<LEADER>n`    |      `:NERDTreeToggle`      |        NERDTree         |
-| Normal |    `<LEADER>S`    |         `:Startify`         |      Start Screen       |
-| Normal |    `<LEADER>h`    |          `<C-w>h`           |    Focus Left Window    |
-| Normal |    `<LEADER>k`    |          `<C-w>k`           |    Focus Top Window     |
-| Normal |    `<LEADER>j`    |          `<C-w>j`           |   Focus Bottom Window   |
-| Normal |    `<LEADER>l`    |          `<C-w>l`           |   Focus Right Window    |
-| Normal |    `<LEADER>-`    |         `:-tabnext`         |      Previous Tab       |
-| Normal |    `<LEADER>=`    |         `:tabnext`          |        Next Tab         |
-| Normal |  `<LEADER><CR>`   |        `:nohlsearch`        | Toggle Highlight Search |
-| Normal |    `<LEADER>b`    |              -              |      LeaderfBuffer      |
-| Normal |    `<LEADER>u`    |      `:UndotreeToggle`      |        UndoTree         |
-| Normal |    `<LEADER>T`    |      `:FloatermToggle`      |        Floaterm         |
-| Normal |    `<LEADER>m`    |              -              |         Minimap         |
-| Normal |    `<LEADER>G`    |     `:Floaterm lazygit`     |    Lazygit (Window)     |
-| Normal |  `<LEADER><Up>`   |        `:res+5<CR>`         |          Res+5          |
-| Normal | `<LEADER><Down>`  |        `:res-5<CR>`         |          Res-5          |
-| Normal | `<LEADER><Left>`  |      `:vertical res-5`      |    Vertical Resize-5    |
-| Normal | `<LEADER><Right>` |      `:vertical res+5`      |    Vertical Resize+5    |
+### Search
 
-### Combination Mappings
+* There are multiple ways to perform searching in `NeoVim Server`: `LeaderF` Plugin(recommended), `FZF` Plugin, `Telescope` Plugin, and the `default searching` offered by Vim
+* Use `/` to search word in the current buffer, `ff`to search files, `fs` to search content in lines, and `fb` to search buffers with [LeaderF](https://github.com/Yggdroot/LeaderF)； use `<TAB>` to toggle between the `insert` mode and `select` mode
+* You may modify the shortcuts in `/config/nvim/keys/mappings.vim` to adjust your need
+* To learn more shortcuts about `LeaderF`, `FZF`, and `Telescope` Plugins, please visit [HERE](https://github.com/yqlbu/neovim-server/wiki/cheat-sheet)
 
-#### Window
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23searching.gif)
 
-`w` is for Window Operations
+### Comment
 
-|  Mode  | Shortcut |    Equivalent     |               Usage                |
-| :----: | :------: | :---------------: | :--------------------------------: |
-| Normal |   `v`    |     `<C-w>v`      |      Split Window Vertically       |
-| Normal |   `h`    |     `<C-w>s`      |     Split Window Horizontally      |
-| Normal |   `=`    | `:vertical res+5` | Increase current window width by 5 |
-| Normal |   `-`    | `:vertical res-5` | Decrease current window width by 5 |
+* To achieve the commenter functionality, `NeoVim Server` uses [NERD Commenter](https://github.com/preservim/nerdcommenter) by default
+* Use `<LEADER>/` in both `Visual` and `Normal` modes to toggle comment on the current line or selected block
 
-#### AsyncRun
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23commenter.gif)
 
-`a` is for AsyncRun
+### Indentation
 
-|  Mode  | Shortcut |        Equivalent         |                            Usage                             |
-| :----: | :------: | :-----------------------: | :----------------------------------------------------------: |
-| Normal |   `c`    |         `:cclose`         |                  Close the QuickFix window                   |
-| Normal |   `p`    | `:AsyncRun -raw python %` | Run current python script and populate the result in the QuickFix window |
+* In `Normal` mode, use `>>` and `<<` to indent and unindent the current line
+* In `Visual` mode, use `<TAB>` and `<Shift><TAB>` to indent and unindent the current line or the selected block of lines
+* In `Insert` mode, use `<TAB>` and `<Shift><TAB>` to indent and unindent the current line
 
-#### Terminal
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23indentation.gif)
 
-`x` is for Terminal Operations
+### Window Management
 
-|  Mode  | Shortcut |        Equivalent         |   Usage    |
-| :----: | :------: | :-----------------------: | :--------: |
-| Normal |   `;`    |      `:FloatermNew`       |  Terminal  |
-| Normal |   `d`    | `:FloatermNew lazydocker` | Lazydocker |
-| Normal |   `y`    |    `:FloatermNew ytop`    |    Ytop    |
-| Normal |   `b`    |  `:FloatermNew bashtop`   |  Bashtop   |
-| Normal |   `r`    |   `:FloatermNew ranger`   |   Ranger   |
-| Normal |   `g`    |  `:FloatermNew lazygit`   |  Lazygit   |
+- Use `sr` to split window vertically and focus on the right window
+- Use `sl` to split window vertically and focus on the left window
+- Use `su` to split window horizontally and focus on the top window
+- Use `sb` to split window horizontally and focus on the bottom window
+- Use `<LEADER> + Arrow` to adjust the window size respectively
+- Use `<LEADER>+ hjkl` to switch focus to different window
+- Use `Q` to close the current focused window
 
-#### Coc
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23window_management.gif)
 
-`c` is for coc
+### Tab Management
 
-|  Mode  | Shortcut |             Equivalent             |                    Usage                     |
-| :----: | :------: | :--------------------------------: | :------------------------------------------: |
-| Normal |   `c`    |        `:CocList commands`         |               CocList commands               |
-| Normal |   `o`    |         `:CocList outline`         |               CocList outline                |
-| Normal |   `m`    |       `:CocList marketplace`       |             CocList marketplace              |
-| Normal |   `d`    |       `:CocList diagnostics`       |             CocList diagnostics              |
-| Normal |   `a`    | `:<Plug>(coc-codeaction-selected)` |   Apply codeAction to the selected region    |
-| Normal |   `rn`   |       `:<Plug>(coc-rename)`        |                    Rename                    |
-| Normal |   `ac`   |     `:<Plug>(coc-codeaction)`      |    Apply codeAction to the current buffer    |
-| Normal |   `qf`   |     `:<Plug>(coc-fix-current)`     | Apply AutoFix to problem on the current line |
-| Normal |   `e`    |       `:CocList extensions`        |              Manage extensions               |
-| Normal |   `k`    |             `:CocPrev`             |    Apply default action to previous item     |
-| Normal |   `j`    |             `:CocNext`             |      Apply default action to next item       |
-| Normal |   `p`    |          `:CocListResume`          |                CocList resume                |
+- Use [Rnvimr](#rnvimr) or [NERD Tree](#nerd-tree) Plugins to open files in a new tab
 
-#### Searching
+- Use `<LEADER>=` and `<LEADER>-` to switch the next tab and the previous tab
 
-`s` is for General Search (FZF)
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23tab_management.gif)
 
-|  Mode  | Shortcut |  Equivalent  |           Usage           |
-| :----: | :------: | :----------: | :-----------------------: |
-| Normal |   `/`    |  `:History`  |      Search history       |
-| Normal |   `;`    | `:Commands`  |      Search commands      |
-| Normal |   `a`    |    `:Ag`     |          Text Ag          |
-| Normal |   `b`    |  `:BLines`   |   Search current buffer   |
-| Normal |   `B`    |  `:Buffers`  |       Open buffers        |
-| Normal |   `c`    |  `:Commits`  |      Search commits       |
-| Normal |   `C`    | `:Bcommits`  |   Search buffer commits   |
-| Normal |   `f`    |   `:Files`   |       Search files        |
-| Normal |   `g`    |  `:GFiles`   |     Search git files      |
-| Normal |   `G`    |  `:GFiles?`  | Search modified git files |
-| Normal |   `h`    |  `:History`  |    Search file history    |
-| Normal |   `H`    | `:History:`  |  Search command history   |
-| Normal |   `l`    |   `:Lines`   |       Search Lines        |
-| Normal |   `m`    |   `:Marks`   |       Search marks        |
-| Normal |   `M`    |   `:Maps`    |    Search normal maps     |
-| Normal |   `p`    | `:Helptags`  |     Search help tags      |
-| Normal |   `P`    |   `:Tags`    |    Search project tags    |
-| Normal |   `s`    | `:Snippets`  |      Search snippers      |
-| Normal |   `S`    |  `:Colors`   |   Search color schemes    |
-| Normal |   `t`    |    `:Rg`     |          Text Rg          |
-| Normal |   `T`    |   `:BTags`   |    Search buffer tags     |
-| Normal |   `w`    |  `:Windows`  |      Search windows       |
-| Normal |   `y`    | `:Filetypes` |     Search file types     |
-| Normal |   `z`    |    `:FZF`    |         Open FZF          |
+### Buffer Management
 
-## Markdown Snippets
+- Use `<TAB>` and `<Shift><TAB>` to jump to the next and previous buffer
+- Use `<Ctl> + i` and `<Ctl> + o` to jump to the next and previous position in the jump list
+- Use `fb` to list and manage the buffer list
 
-### Custom Snippets
+![](https://objectstorage.ca-toronto-1.oraclecloud.com/n/yzpqsgba6ssd/b/bucket-20200425-1646-media/o/Usage%23basic_usage%23buffer_management.gif)
 
-|  Mode  | Shortcut |                            Usage                             |
-| :----: | :------: | :----------------------------------------------------------: |
-| Insert |   `,f`   |              Go to the next <++> (placeholder)               |
-| Insert |   `,w`   | Go to the next <++> (placeholder) and automatically creates new line |
+## File Manager
 
-|  Mode  | Shortcut |        Usage         |
-| :----: | :------: | :------------------: |
-| Insert |   `,n`   |        `---`         |
-| Insert |   `,b`   |    **Bold** text     |
-| Insert |   `,s`   |   ~~Strick~~ text    |
-| Insert |   `,i`   |    *Italic* text     |
-| Insert |   `,d`   | `Code block in line` |
-| Insert |   `,c`   |   `Block of code`    |
-| Insert |   `,m`   |  `- [ ]` Check mark  |
-| Insert |   `,p`   |       Picture        |
-| Insert |   `,a`   |       [Link]()       |
-| Insert |   `,1`   |         # H1         |
-| Insert |   `,2`   |        ## H2         |
-| Insert |   `,3`   |        ### H3        |
-| Insert |   `,4`   |       #### H4        |
-| Insert |   `,l`   |       --------       |
+Coming soon
 
 ## Programming Essentials
 
 Coming soon
 
-## Plugins Key Mappings
+## Extensions Usage
 
-### Vim Surround
+Coming soon
 
-> Surround.vim is all about "surroundings": parentheses, brackets, quotes, XML tags, and more. The plugin provides mappings to easily delete, change and add such surroundings in pairs
+### NERD Tree
 
-Docs: [https://github.com/tpope/vim-surround](https://github.com/tpope/vim-surround)
-
-|  Mode  |      Shortcut      |              Example              |            Usage             |
-| :----: | :----------------: | :-------------------------------: | :--------------------------: |
-| Normal | `yss<quote type>`  |               yss"                | Wrap the entire line with "" |
-| Normal | `ysiw<quote type>` |               ysiw"               |      Wrap word with ""       |
-| Visual |  `S<quote type>`   | Selected the text then press [S"] |  Wrap selected text with ""  |
-| Normal |  `ds<quote type>`  |                ds"                |       Delete quote ""        |
-| Normal | `cs<quote type> `  |               cs"'                |  Change quote from "" to ''  |
-
-### Rnvimr (Ranger)
-
-> Rnvimr is a NeoVim plugin that allows you to use Ranger in a floating window.
-
-Docs: [https://github.com/kevinhwang91/rnvimr](https://github.com/kevinhwang91/rnvimr)
-
-|  Mode  |      Operator       |              Usage              |
-| :----: | :-----------------: | :-----------------------------: |
-| Normal |     `<LEADER>r`     | Toggle Ranger in a float window |
-| Normal |       `<C-t>`       |     Open file in a new tab      |
-| Normal |       `<C-v>`       |  Open file in a vertical split  |
-| Normal |       `<C-x>`       | Open file in a horizontal split |
-| Normal |       `<C-f>`       |            Open FZF             |
-| Normal |         `M`         |     Create a new directory      |
-| Normal | `:touch <filename>` |        Create a new file        |
-
-### NERD Commenter
-
-> A powerful tool to comment lines
-
-Docs: https://github.com/preservim/nerdcommenter
-
-|  Mode  |      Shortcut      |                        Usage                         |
-| :----: | :----------------: | :--------------------------------------------------: |
-| Visual |    `<LEADER>/`     | Toggle comment on the current line or selected block |
-| Visual |    `<LEADER>cc`    |    Comment out the current line or selected block    |
-| Visual |    `<LEADER>cu`    |           Uncomments the selected line(s).           |
-| Visual | `<LEADER>c<SPACE>` | Toggle comment on the current line or selected block |
+### Rnvimr
 
 ### Which Key
 
-> vim-which-key is vim port of emacs-which-key that displays available keybindings in a popup
-
-Docs: https://github.com/liuchengxu/vim-which-key
-
-|  Mode  |  Shortcut  |        Usage        |
-| :----: | :--------: | :-----------------: |
-| Visual | `<LEADER>` | Invoke the menu bar |
-| Normal | `<LEADER>` | Invoke the menu bar |
-
 ### Float Term
-
-> Use (Neo)Vim terminal in the floating/popup window.
-
-Docs: [https://github.com/voldikss/vim-floaterm](https://github.com/voldikss/vim-floaterm)
-
-|   Mode   |         Shortcut         |                    Usage                    |
-| :------: | :----------------------: | :-----------------------------------------: |
-|  Normal  |       `<LEADER>T`        |     Invoke the floating terminal window     |
-|  Normal  |         `<C-x>`          |     Invoke the floating terminal window     |
-| Terminal |           `X`            |      Hide the floating terminal window      |
-| Terminal |         `<C-x>`          |      Hide the floating terminal window      |
-|  Normal  | `:FloatermNew <Program>` | Open a program in the float terminal window |
 
 ### Minimap
 
-> Blazing fast minimap for vim, powered by code-minimap written in Rust
-
-Docs: [https://github.com/wfxr/minimap.vim](https://github.com/wfxr/minimap.vim)
-
-|  Mode  |  Shortcut   |                 Usage                 |
-| :----: | :---------: | :-----------------------------------: |
-| Normal | `<LEADER>m` | Toggle the mini-map on the right side |
-
 ### LeaderF
 
-> An efficient fuzzy finder that helps to locate files, buffers, mrus, gtags, etc. on the fly
-
-Docs: [https://github.com/Yggdroot/LeaderF](https://github.com/Yggdroot/LeaderF)
-
-|  Mode  | Shortcut |          Usage          |
-| :----: | :------: | :---------------------: |
-| Normal |   `ff`   |      Search files       |
-| Normal |   `fs`   | Search content in lines |
-| Normal |   `fb`   |     Search buffers      |
+### Telescope
 
 ### Undo Tree
 
-> The plug-in visualizes undo history and makes it easier to browse and switch between different undo branches
-
-Docs: [https://github.com/mbbill/undotree](https://github.com/mbbill/undotree)
-
-|  Mode  |  Shortcut   |      Usage       |
-| :----: | :---------: | :--------------: |
-| Normal | `<LEADER>u` | Toggle Undo Tree |
-
-### NERDTree
-
-> The NERDTree is a file system explorer for the Vim editor. Using this plugin, users can visually browse complex directory hierarchies, quickly open files for reading or editing, and perform basic file system operations
-
-Docs: [https://github.com/preservim/nerdtree](https://github.com/preservim/nerdtree)
-
-|  Mode  |  Shortcut   |                            Usage                             |
-| :----: | :---------: | :----------------------------------------------------------: |
-| Normal |   `<C-n>`   |                       Toggle NERDTree                        |
-| Normal | `<LEADER>n` |                       Toggle NERDTree                        |
-| Normal |     `t`     |             Open the selected file in a new tab              |
-| Normal |     `s`     |      Open the selected file in a vertical split window       |
-| Normal |     `g`     |     Open the selected file in a horizontal split window      |
-| Normal |     `m`     | Brings up the NERD Tree menu to `add file/dir`; `delete file/dir` |
-
 ### Tabular
 
-> Sometimes, it's useful to line up text. Naturally, it's nicer to have the computer do this for you, since aligning things by hand quickly becomes unpleasant. While there are other plugins for aligning text, the ones I've tried are either impossibly difficult to understand and use, or too simplistic to handle complicated tasks. This plugin aims to make the easy things easy and the hard things possible, without providing an unnecessarily obtuse interface. It's still a work in progress, and criticisms are welcome.
-
-Docs: [https://github.com/godlygeek/tabular](https://github.com/godlygeek/tabular)
-
-|  Mode  | Shortcut |                   Usage                   |
-| :----: | :------: | :---------------------------------------: |
-| Visual |   `tb`   | Format a block of text in certain pattern |
+### Vim Surround
 
 ### Coc
 
-> Make your Vim/Neovim as smart as VSCode
-
-Docs: [https://github.com/neoclide/coc.nvim](https://github.com/neoclide/coc.nvim)
-
-Check reference @ [Leader Key Mappings](#leader-key-mappings)
-
 ### Lazygit
-
-> A simple terminal UI for git commands, written in Go with the gocui library
-
-Docs: https://github.com/jesseduffield/lazygit
-
-|  Mode  |  Shortcut   |             Usage              |
-| :----: | :---------: | :----------------------------: |
-| Normal | `<LEADER>G` | Open lazygit in a float window |
-| Normal |   `<C-g>`   |   Open lazygit in a new tab    |
 
 ### AsyncRun
 
-> A plugin that enables you to run shell commands in background and read output in the quickfix window in realtime
+## Markdown Support
 
-Docs: https://github.com/skywind3000/asyncrun.vim
+Coming soon
 
-|  Mode  |   Shortcut   |                            Usage                             |
-| :----: | :----------: | :----------------------------------------------------------: |
-| Normal |   `<C-p>`    | Run the current python script and populate the result in the  `QuickFix` window |
-| Normal | `<LEADER>ap` | Run the current python script and populate the result in the  `QuickFix` window |
-| Normal | `<LEADER>ac` |                 Close the `QuickFix` window                  |
+### Custom Snippets
 
+Coming soon
