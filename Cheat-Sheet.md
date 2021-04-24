@@ -3,6 +3,7 @@
 * [Basic Key Mappings](#basic-key-mappings)
   * [Save, Quit, and Reload](#save-quit-and-reload)
   * [Insert](#insert)
+  * [Move Lines](#move-lines)
   * [Navigation](#navigation)
   * [Terminal](#terminal)
   * [Mark](#mark)
@@ -74,6 +75,15 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Insert | `<C-w>`  |  `<C-w>`   |     Delete previous word in the current cursor position      |
 | Insert | `<C-e>`  |  `<C-o>$`  |          Move cursor to the end of the current line          |
 | Insert | `<C-a>`  |  `<C-o>0`  |       Move cursor to the beginning of the current line       |
+
+#### Move Lines
+
+|  Mode  |  Shortcut  |   Equivalent    |            Usage            |
+| :----: | :--------: | :-------------: | :-------------------------: |
+| Normal |  `<S-Up>`  |   `:m-2<CR>`    | Move the current line above |
+| Normal | `<S-Down>` |    `:m+<CR>`    | Move the current line below |
+| Insert |  `<S-Up>`  | `<Esc>:m-2<CR>` | Move the current line above |
+| Insert | `<S-Down>` | `<Esc>:m+<CR>`  | Move the current line below |
 
 #### Navigation
 
