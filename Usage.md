@@ -10,6 +10,7 @@
   * [Navigation](#navigation)
   * [Terminal](#terminal)
   * [Insert](#insert)
+  * [Move Lines](#move-lines)
   * [Mark](#mark)
   * [Selection](#selection)
   * [Register](#register)
@@ -118,6 +119,10 @@ The `<LEADER>` key is defined  as `<SPACE>` by default, `<SPACE>` will be referr
 Coming soon
 
 ### Insert
+
+Coming soon
+
+#### Move Lines
 
 Coming soon
 
