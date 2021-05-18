@@ -130,7 +130,7 @@ Coming soon
 
 - Use `m<Letter>`, e.g `ma` to mark/unmark the current cursor position as `a`
 - Use `'<Letter>`, e.g `'a` to jump to the line of mark `a`
-- Use ``<Letter>`, e.g a` to jump to the position (line and column) of mark a
+- Use <kbd>`</kbd> + <kbd>Letter</kbd> to jump to the position (line and column) of mark a
 - Use `d'<Letter>`, e.g `d'a` to delete from current line to line of mark `a`
 - Use `c'<Letter>`, e.g `c'a` to change text from current line to line of `a`
 - Use `y'<Letter>`, e.g `y'a` to copy text from current line to line of `a`
