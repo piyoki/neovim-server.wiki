@@ -128,6 +128,8 @@ Alternatives:
 
 #### Mark
 
+Notes: `Capital Letter` works for all the files in the current buffer at once, whereas `Lower Case Letter` only works for each individual file.
+
 |  Mode  | Shortcut | Equivalent |                     Usage                      |
 | :----: | :------: | :--------: | :--------------------------------------------: |
 | Normal |   `ma`   |    `ma`    | Mark/Unmark the current cursor position as `a` |
