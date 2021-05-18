@@ -132,7 +132,7 @@ Alternatives:
 | :----: | :------: | :--------: | :--------------------------------------------: |
 | Normal |   `ma`   |    `ma`    | Mark/Unmark the current cursor position as `a` |
 | Normal |   `'a`   |    `'a`    |            Jump to line of mark `a`            |
-| Normal |   ``a`   |    ``a`    | Jump to position (line and column) of mark `a` |
+| Normal |    `a    |     `a     | Jump to position (line and column) of mark `a` |
 | Normal |  `d'a`   |   `d'a`    |  Delete from current line to line of mark `a`  |
 | Normal |  `c'a`   |   `c'a`    |  Change text from current line to line of `a`  |
 | Normal |  `y'a`   |   `y'a`    |   Copy text from current line to line of `a`   |
