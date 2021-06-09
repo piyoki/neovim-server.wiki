@@ -87,22 +87,23 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 #### Navigation
 
-|  Mode  | Shortcut | Equivalent |                      Usage                       |
-| :----: | :------: | :--------: | :----------------------------------------------: |
-| Normal |   `J`    |    `5j`    |           Move cursor 5 lines downward           |
-| Normal |   `K`    |    `5k`    |            Move cursor 5 lines upward            |
-| Normal |   `L`    |    `w`     |           Move cursor to the next word           |
-| Normal |   `H`    |    `b`     |         Move cursor to the previous word         |
-| Normal |   `=`    |    `n`     |                   Next result                    |
-| Normal |   `-`    |    `N`     |                 Previous result                  |
-| Normal |   `G`    |    `G`     |      Move cursor the last line of the file       |
-| Normal |   `gg`   |    `gg`    |    Move cursor to the first line of the file     |
-| Normal | `<C-e>`  |    `$`     |    Move cursor to the end of the current line    |
-| Normal | `<C-a>`  |    `0`     | Move cursor to the beginning of the current line |
-| Visual | `<C-e>`  |    `$`     |    Move cursor to the end of the current line    |
-| Visual | `<C-a>`  |    `0`     | Move cursor to the beginning of the current line |
-| Insert | `<C-e>`  |  `<C-o>$`  |    Move cursor to the end of the current line    |
-| Insert | `<C-a>`  |  `<C-o>0`  | Move cursor to the beginning of the current line |
+|  Mode  |  Shortcut   | Equivalent  |                      Usage                       |
+| :----: | :---------: | :---------: | :----------------------------------------------: |
+| Normal |     `J`     |    `5j`     |           Move cursor 5 lines downward           |
+| Normal |     `K`     |    `5k`     |            Move cursor 5 lines upward            |
+| Normal |     `L`     |     `w`     |           Move cursor to the next word           |
+| Normal |     `H`     |     `b`     |         Move cursor to the previous word         |
+| Normal |     `=`     |     `n`     |                   Next result                    |
+| Normal |     `-`     |     `N`     |                 Previous result                  |
+| Normal |     `G`     |     `G`     |      Move cursor the last line of the file       |
+| Normal |    `gg`     |    `gg`     |    Move cursor to the first line of the file     |
+| Normal | `[NUMBER]G` | `[NUMBER]G` |       Move the cursor the a specific line        |
+| Normal |   `<C-e>`   |     `$`     |    Move cursor to the end of the current line    |
+| Normal |   `<C-a>`   |     `0`     | Move cursor to the beginning of the current line |
+| Visual |   `<C-e>`   |     `$`     |    Move cursor to the end of the current line    |
+| Visual |   `<C-a>`   |     `0`     | Move cursor to the beginning of the current line |
+| Insert |   `<C-e>`   |  `<C-o>$`   |    Move cursor to the end of the current line    |
+| Insert |   `<C-a>`   |  `<C-o>0`   | Move cursor to the beginning of the current line |
 
 #### Terminal
 
@@ -130,14 +131,14 @@ Alternatives:
 
 Notes: `Capital Letter` works for all the files in the current buffer at once, whereas `Lower Case Letter` only works for each individual file.
 
-|  Mode  | Shortcut | Equivalent |                     Usage                      |
-| :----: | :------: | :--------: | :--------------------------------------------: |
-| Normal |   `ma`   |    `ma`    | Mark/Unmark the current cursor position as `a` |
-| Normal |   `'a`   |    `'a`    |            Jump to line of mark `a`            |
-| Normal |    `a    |     `a     | Jump to position (line and column) of mark `a` |
-| Normal |  `d'a`   |   `d'a`    |  Delete from current line to line of mark `a`  |
-| Normal |  `c'a`   |   `c'a`    |  Change text from current line to line of `a`  |
-| Normal |  `y'a`   |   `y'a`    |   Copy text from current line to line of `a`   |
+|  Mode  |  Shortcut   |                   Equivalent                   |                     Usage                      |
+| :----: | :---------: | :--------------------------------------------: | :--------------------------------------------: |
+| Normal |    `ma`     |                      `ma`                      | Mark/Unmark the current cursor position as `a` |
+| Normal |    `'a`     |                      `'a`                      |            Jump to line of mark `a`            |
+| Normal | `a     | `a | Jump to position (line and column) of mark `a` |                                                |
+| Normal |    `d'a`    |                     `d'a`                      |  Delete from current line to line of mark `a`  |
+| Normal |    `c'a`    |                     `c'a`                      |  Change text from current line to line of `a`  |
+| Normal |    `y'a`    |                     `y'a`                      |   Copy text from current line to line of `a`   |
 
 #### Increment
 
