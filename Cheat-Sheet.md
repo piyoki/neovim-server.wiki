@@ -107,13 +107,15 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 
 #### Terminal
 
-|   Mode   | Shortcut |         Equivalent          |               Usage               |
-| :------: | :------: | :-------------------------: | :-------------------------------: |
-|  Normal  | `:term`  |           `:term`           | Open a terminal in current buffer |
-|  Normal  | `<C-x>`  |      `:FloatermToggle`      | Toggle a floating terminal window |
-| Terminal | `<C-x>`  | `<C-\><C-n>:FloatermToggle` | Hide the floating terminal window |
-| Terminal |   `Q`    |        `<C-\><C-n>`         | Set the terminal to `normal mode` |
-| Terminal |   `i`    |             `i`             | Set the terminal to `insert mode` |
+|   Mode   |  Shortcut   |         Equivalent          |               Usage                |
+| :------: | :---------: | :-------------------------: | :--------------------------------: |
+|  Normal  |   `:term`   |           `:term`           | Open a terminal in current buffer  |
+|  Normal  | `<LEADER>,` |    `:tabe<CR>:term<CR>`     |    Open a terminal in a new tab    |
+|  Normal  |   `<C-x>`   |      `:FloatermToggle`      | Toggle a floating terminal window  |
+| Terminal |   `<C-x>`   | `<C-\><C-n>:FloatermToggle` | Hide the floating terminal window  |
+| Terminal |   `<Esc>`   |        `<C-\><C-n>`         | Set the terminal to `normal mode`  |
+| Terminal |     `i`     |             `i`             | Set the terminal to `insert mode`  |
+| Terminal |     `Q`     |     `<C-\><C-N>:q<CR>`      | Exit terminal and close the window |
 
 #### Copy & Paste
 
@@ -266,30 +268,31 @@ Notes: `Capital Letter` works for all the files in the current buffer at once, w
 
 ### Single Mappings
 
-|  Mode  |     Shortcut      |         Equivalent          |          Usage          |
-| :----: | :---------------: | :-------------------------: | :---------------------: |
-| Normal |    `<LEADER>/`    | `<Plug>NERDCommenterToggle` |     Toggle Comment      |
-| Normal |    `<LEADER>e`    |   `:CocCommand explorer`    |        Explorer         |
-| Normal |    `<LEADER>f`    |       `:Leaderf File`       |      Search Files       |
-| Normal |    `<LEADER>r`    |       `:RnvimrToggle`       |         Ranger          |
-| Normal |    `<LEADER>n`    |      `:NERDTreeToggle`      |        NERDTree         |
-| Normal |    `<LEADER>S`    |         `:Startify`         |      Start Screen       |
-| Normal |    `<LEADER>h`    |          `<C-w>h`           |    Focus Left Window    |
-| Normal |    `<LEADER>k`    |          `<C-w>k`           |    Focus Top Window     |
-| Normal |    `<LEADER>j`    |          `<C-w>j`           |   Focus Bottom Window   |
-| Normal |    `<LEADER>l`    |          `<C-w>l`           |   Focus Right Window    |
-| Normal |    `<LEADER>-`    |         `:-tabnext`         |      Previous Tab       |
-| Normal |    `<LEADER>=`    |         `:tabnext`          |        Next Tab         |
-| Normal |  `<LEADER><CR>`   |        `:nohlsearch`        | Toggle Highlight Search |
-| Normal |    `<LEADER>b`    |              -              |      LeaderfBuffer      |
-| Normal |    `<LEADER>u`    |      `:UndotreeToggle`      |        UndoTree         |
-| Normal |    `<LEADER>T`    |      `:FloatermToggle`      |        Floaterm         |
-| Normal |    `<LEADER>m`    |              -              |         Minimap         |
-| Normal |    `<LEADER>G`    |     `:Floaterm lazygit`     |    Lazygit (Window)     |
-| Normal |  `<LEADER><Up>`   |        `:res+5<CR>`         |          Res+5          |
-| Normal | `<LEADER><Down>`  |        `:res-5<CR>`         |          Res-5          |
-| Normal | `<LEADER><Left>`  |      `:vertical res-5`      |    Vertical Resize-5    |
-| Normal | `<LEADER><Right>` |      `:vertical res+5`      |    Vertical Resize+5    |
+|  Mode  |     Shortcut      |         Equivalent          |            Usage             |
+| :----: | :---------------: | :-------------------------: | :--------------------------: |
+| Normal |    `<LEADER>/`    | `<Plug>NERDCommenterToggle` |        Toggle Comment        |
+| Normal |    `<LEADER>e`    |   `:CocCommand explorer`    |           Explorer           |
+| Normal |    `<LEADER>f`    |       `:Leaderf File`       |         Search Files         |
+| Normal |    `<LEADER>r`    |       `:RnvimrToggle`       |            Ranger            |
+| Normal |    `<LEADER>n`    |      `:NERDTreeToggle`      |           NERDTree           |
+| Normal |    `<LEADER>S`    |         `:Startify`         |         Start Screen         |
+| Normal |    `<LEADER>h`    |          `<C-w>h`           |      Focus Left Window       |
+| Normal |    `<LEADER>k`    |          `<C-w>k`           |       Focus Top Window       |
+| Normal |    `<LEADER>j`    |          `<C-w>j`           |     Focus Bottom Window      |
+| Normal |    `<LEADER>l`    |          `<C-w>l`           |      Focus Right Window      |
+| Normal |    `<LEADER>-`    |         `:-tabnext`         |         Previous Tab         |
+| Normal |    `<LEADER>=`    |         `:tabnext`          |           Next Tab           |
+| Normal |  `<LEADER><CR>`   |        `:nohlsearch`        |   Toggle Highlight Search    |
+| Normal |    `<LEADER>b`    |              -              |        LeaderfBuffer         |
+| Normal |    `<LEADER>u`    |      `:UndotreeToggle`      |           UndoTree           |
+| Normal |    `<LEADER>T`    |      `:FloatermToggle`      |           Floaterm           |
+| Normal |    `<LEADER>m`    |              -              |           Minimap            |
+| Normal |    `<LEADER>G`    |     `:Floaterm lazygit`     |       Lazygit (Window)       |
+| Normal |  `<LEADER><Up>`   |        `:res+5<CR>`         |            Res+5             |
+| Normal | `<LEADER><Down>`  |        `:res-5<CR>`         |            Res-5             |
+| Normal | `<LEADER><Left>`  |      `:vertical res-5`      |      Vertical Resize-5       |
+| Normal | `<LEADER><Right>` |      `:vertical res+5`      |      Vertical Resize+5       |
+| Normal |    `<LEADER>,`    |    `:tabe<CR>:term<CR>`     | Open a terminal in a new tab |
 
 ### Combination Mappings
 
