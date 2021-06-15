@@ -242,6 +242,7 @@ Notes: `Capital Letter` works for all the files in the current buffer at once, w
 | Normal | `<Leader><left>`  |       `:vertical resize-5`        |        Decrease the height of the window by 5         |
 | Normal |      `<TAB>`      |             `:bnext`              |                Move to the next buffer                |
 | Normal |     `<S-TAB>`     |           `:bprevious`            |              Move to the previous buffer              |
+| Normal |     `:tabm N`     |             `:tabm N`             | Move the tab to a specific spot in the tab order `N`  |
 | Normal |      `<C-i>`      |              `<C-i>`              |        Go to he next position in the jump list        |
 | Normal |      `<C-o>`      |              `<C-o>`              |     Go to the previous position in the jump list      |
 | Normal |    `<LEADER>=`    |            `:tabnext`             |                    Go the next tab                    |
