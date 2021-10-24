@@ -97,6 +97,8 @@ Note: The `<LEADER>`key is defined  as `<SPACE>` by default
 | Normal |             `-`             |              `N`              |                       Previous result                        |
 | Normal |             `G`             |              `G`              |            Move cursor the last line of the file             |
 | Normal |            `gg`             |             `gg`              |          Move cursor to the first line of the file           |
+| Normal |             `w`             |              `w`              |           Move cursor to the beginning of the word           |
+| Normal |             `e`             |              `e`              |              Move cursor to the end of the word              |
 | Normal |             `f`             |              `f`              |         Move cursor to the position input character          |
 | Normal |             `t`             |              `t`              | Move cursor the one character prior to the position of the input character |
 | Normal |             `0`             |              `0`              |             Move cursor to the beginning of line             |
