@@ -32,7 +32,8 @@
 ## [Reference]()
 
 * [Vim Tutorial](https://www.tutorialspoint.com/vim/vim_macros.htm)
-* [Vim CheatSheet Diagram](https://quickref.me/vim)
+* [Vim Cheat Sheet Diagram](https://quickref.me/vim)
+* [Vim Cheat Sheet](https://vim.rtorr.com/)
 
 ## [F.A.Q](https://github.com/yqlbu/neovim-server/wiki/F.A.Q)
 
